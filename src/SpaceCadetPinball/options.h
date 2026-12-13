@@ -296,4 +296,6 @@ struct optionsStruct
 	IntOption BackgroundMode;
 	FloatOption BackgroundSpeed;
 	IntOption ExciteLevel;
+	StringOption InstallId;
+	BoolOption InstallReported;
 };

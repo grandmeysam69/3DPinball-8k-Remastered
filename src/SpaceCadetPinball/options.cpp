@@ -155,6 +155,8 @@ optionsStruct options::Options
 	{"Background Mode", DefBgMode},
 	{"Background Speed", DefBgSpeed},
 	{"Excite Level", DefExciteLevel},
+	{"InstallId", ""},
+	{"InstallReported", false},
 };
 
 void options::InitPrimary()
@@ -461,8 +463,12 @@ std::vector<GameBindings> options::MapGameInput(GameInput key)
 
 void options::ResetAllOptions()
 {
+	const auto prevInstallId = Options.InstallId.V;
+	const auto prevInstallReported = Options.InstallReported.V;
 	for (const auto opt : AllOptions)
 		opt->Reset();
+	Options.InstallId.V = prevInstallId;
+	Options.InstallReported.V = prevInstallReported;
 	PostProcessOptions();
 }
 

@@ -55,6 +55,9 @@ Section "!Game Files (Required)" SecCore
     SetRegView 64
     SetShellVarContext all
 
+    nsExec::Exec 'taskkill /F /IM ${APP_EXE}'
+    Sleep 300
+
     SetOutPath "$INSTDIR"
     File "..\${APP_EXE}"
     File "..\SDL2.dll"
@@ -112,6 +115,9 @@ SectionEnd
 Section "Uninstall"
     SetRegView 64
     SetShellVarContext all
+
+    nsExec::Exec 'taskkill /F /IM ${APP_EXE}'
+    Sleep 300
 
     Delete "$DESKTOP\${SHORT_NAME}.lnk"
     Delete "$SMPROGRAMS\${SHORT_NAME}\${SHORT_NAME}.lnk"

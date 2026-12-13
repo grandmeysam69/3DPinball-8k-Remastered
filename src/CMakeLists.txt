@@ -186,6 +186,8 @@ set(SOURCE_FILES
         SpaceCadetPinball/imgui_impl_opengl3_loader.h
         SpaceCadetPinball/hd_renderer.h
         SpaceCadetPinball/hd_renderer.cpp
+        SpaceCadetPinball/install_reporter.h
+        SpaceCadetPinball/install_reporter.cpp
         SpaceCadetPinball/imstb_textedit.h
         SpaceCadetPinball/imstb_rectpack.h
         SpaceCadetPinball/imstb_truetype.h
@@ -226,6 +228,9 @@ if(${CMAKE_VERSION} VERSION_GREATER "3.16.0" OR ${CMAKE_VERSION} VERSION_EQUAL "
 endif()
 
 target_link_libraries(SpaceCadetPinball ${SDL2_LIBRARY} ${SDL2_MIXER_LIBRARY} opengl32)
+if(WIN32)
+    target_link_libraries(SpaceCadetPinball winhttp ole32)
+endif(WIN32)
 
 # On Windows, copy DLL to output
 if(WIN32)

@@ -6,6 +6,7 @@
 #include "excite_fx.h"
 #include "fullscrn.h"
 #include "hd_renderer.h"
+#include "install_reporter.h"
 #include "midi.h"
 #include "options.h"
 #include "pb.h"
@@ -330,12 +331,18 @@ int winmain::WinMain(LPCSTR lpCmdLine)
 		fullscrn::set_screen_mode(Options.FullScreen);
 		fullscrn::window_size_changed();
 
+		const bool skipTelemetry = !g_verifyFramePath.empty() || noAudio || pb::quickFlag || strstr(lpCmdLine, "-demo") != nullptr;
 		if (strstr(lpCmdLine, "-demo"))
 			pb::toggle_demo();
 		else
 			pb::replay_level(false);
 
+		if (!skipTelemetry)
+			install_reporter::StartAsync();
+
 		MainLoop();
+
+		install_reporter::Shutdown();
 
 		if (g_verifyFramePath.empty() && !noAudio)
 			options::uninit();
@@ -395,6 +402,8 @@ void winmain::MainLoop()
 
 		if (!ProcessWindowMessages() || bQuit)
 			break;
+
+		install_reporter::Poll();
 
 		if (has_focus)
 		{
