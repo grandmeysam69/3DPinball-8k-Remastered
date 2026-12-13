@@ -35,7 +35,7 @@ Even the best vision-conditioned generative models (`image-to-image`) deviate sl
 2. **Step 2 — Multi-Stage Geometric Rectification:** Never stretch a generated master linearly. Lock it back onto the `1x` coordinate frame mathematically:
    - **Coarse Global Lock:** Extract boundary structural lines (e.g., cabinet walls, viewport frames, horizon lines) on both reference and AI output via edge regression, compute a **Hartley-normalized DLT `3x3` Projective Homography**, then refine `H` at medium scale (`2x`) using corner-filtered (`Harris eig_min`) gradient-edge matching while discarding the top `10–15%` error outliers.
    - **Dense Sub-Pixel Interior Registration:** Run dense **Zero-Mean Normalized Cross-Correlation (`ZNCC`)** over Sobel edge magnitude patches (`4x` scale) with parabolic sub-pixel peak interpolation and local median outlier rejection.
-   - **Continuous Non-Rigid Warp with Hard Boundary Pins (`TPS RBF`):** Fit a Thin-Plate Spline `RBFInterpolator` over the dense interior matches (`dx, dy`), **and explicitly insert `[0, 0]` zero-displacement hard anchor pins along all straight architectural boundaries, outer rails, and UI panel seams**. Without boundary pins, unconstrained RBF warps curve straight lines and dent edges.
+   - **Continuous Non-Rigid Warp with Hard Boundary Pins (`TPS RBF`):** Fit a Thin-Plate Spline `RBFInterpolator` over the dense interior matches (`dx, dy`), **and explicitly insert `[0, 0]` zero-displacement hard anchor pins along all straight architectural boundaries, outer cabinet/viewport frames, outer rails, and UI panel seams**. Without outer-frame boundary pins, unconstrained RBF warps curve straight lines and dent exterior bezels.
 3. **Step 3 — Scrub Baked Moving Objects:** Before slicing or compositing, programmatically detect and inpaint any resting objects accidentally painted onto the background by AI (switches, springs, movable hatches, items) using neighboring clean textures.
 
 ### Stage B: Overlapping Tile Amplification Without Double-Exposure Ghosting
@@ -97,3 +97,16 @@ An AI agent MUST NEVER declare a visual remaster complete based solely on exit c
 3. **Tier C — Automated Live Engine GPU Framebuffer Capture (`-verify` Hook):**
    - Build deterministic verification flags directly into the compiled binary (e.g., an automated demo play capture flag + an "illuminate/activate all overlays" test switch) that capture the **actual live OpenGL/DirectX framebuffer** to disk.
    - Visually inspect zoomed crops of the live GPU screenshot—this is the only reliable way to catch runtime-only coordinate, padding, shader-pass, blending, or depth-test bugs before handoff.
+
+---
+
+## 8. Animated GPU Backdrops & Non-Intrusive Multi-Tier VFX (Zero Physics Coupling)
+
+Many classic `2D`/`2.5D` games have pure static black (`#000000`) exterior cabinet margins, sky cutouts, or void borders. Enhancing those regions with live shaders and modern gameplay feedback requires strict GPU layer isolation:
+
+1. **Back-Layer Procedural Shaders & Polar UV Seam Prevention:**
+   - **Clean Exterior Alpha Cutouts:** Keep exterior borders and sky openings cleanly alpha-cut on the `8K` static master (zero opaque backing or gray fringe) so the GPU draws animated procedural/parallax backdrops **strictly underneath** the opaque playfield (`backdrop pass -> cut-out master pass`) without ever bleeding on top of game art or getting hidden behind opaque rects.
+   - **Avoid `atan2` Branch-Cut Seams:** Passing raw polar angles `atan2(y, x)` directly into continuous noise/FBM functions produces a sharp vertical or horizontal seam at the `±π` discontinuity. Always sample angular coordinates via seamless trig projections `(cos θ, sin θ)` or wrapped 2D periodic noise, and shade spherical/volumetric backdrop elements with smooth analytic limb darkening and multi-octave glow instead of flat shaded circles.
+2. **Pure-Observer Multi-Tier Gameplay VFX Engine:**
+   - Offer an opt-in visual intensity ladder (`Tier 0` = pure authentic classic presentation; `Tier 1..N` = ambient breathing glow, motion trails, impact sparks, soft additive bloom bursts, and subtle visual-only camera impulse on major events).
+   - Enforce a **strict read-only observer contract**: the VFX engine may read `1x` entity positions, velocities, and collision triggers, but must apply camera shake exclusively to the GPU view/projection transform (never mutating `1x` physics state) and clamp additive opacity/particle budgets so player sightlines and active trajectories remain unobstructed.
