@@ -1,0 +1,46 @@
+# Build outputs & binaries
+/build/
+/build_*/
+CMakeCache.txt
+CMakeFiles/
+*.obj
+*.o
+/*.exe
+/*.dll
+*.pdb
+*.log
+*.bmp
+__pycache__/
+*.pyc
+/installer/*.exe
+
+# Intermediate AI / QA / Reference art folders (keep showcase banner PICS/A1.png)
+/PICS/*
+!/PICS/A1.png
+/assets/qa/
+/assets/raw/
+/assets/references/
+/assets/tiles_in/
+/assets/unified/
+
+# Unused master backups / validation arrays inside assets/remaster_8k
+/assets/remaster_8k/*_base.png
+/assets/remaster_8k/table_full_12x.png
+/assets/remaster_8k/lights_8k_meta.json
+/assets/remaster_8k/plunger_window_geom.json
+/assets/remaster_8k/sprites/*.npy
+
+# Keep only required x86_64 MinGW headers, import libs, and runtime DLLs in third_party
+/third_party/SDL2-2.30.11/i686-w64-mingw32/
+/third_party/SDL2-2.30.11/docs/
+/third_party/SDL2-2.30.11/test/
+/third_party/SDL2_mixer-2.8.1/i686-w64-mingw32/
+/third_party/**/lib/libSDL2.a
+/third_party/**/lib/libSDL2_test.a
+/third_party/**/lib/libSDL2_mixer.a
+
+# Local / user files
+imgui_pb.ini
+*.user
+.vscode/
+.vs/

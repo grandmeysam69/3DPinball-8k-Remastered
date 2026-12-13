@@ -1,0 +1,7366 @@
+{
+  "virtual_screen": {
+    "width": 600,
+    "height": 416
+  },
+  "target_scale": 12,
+  "target_screen": {
+    "width": 7200,
+    "height": 4992
+  },
+  "table_origin": {
+    "x": 137,
+    "y": 2,
+    "w": 365,
+    "h": 470,
+    "visible_h": 416
+  },
+  "background_origin": {
+    "x": 386,
+    "y": 12,
+    "w": 203,
+    "h": 394
+  },
+  "ui_boxes": {
+    "score1": {
+      "x": 433,
+      "y": 197,
+      "w": 135,
+      "h": 22
+    },
+    "ballcount1": {
+      "x": 553,
+      "y": 152,
+      "w": 15,
+      "h": 22
+    },
+    "player_number1": {
+      "x": 403,
+      "y": 197,
+      "w": 15,
+      "h": 22
+    },
+    "info_text_box": {
+      "x": 405,
+      "y": 239,
+      "w": 165,
+      "h": 44
+    },
+    "mission_text_box": {
+      "x": 405,
+      "y": 303,
+      "w": 165,
+      "h": 88
+    }
+  },
+  "components": [
+    {
+      "group_index": 2,
+      "name": "background",
+      "type": "SidebarBackground",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 386,
+        "y": 12,
+        "w": 203,
+        "h": 394
+      },
+      "frames": [
+        {
+          "group_index": 2,
+          "frame_index": 0,
+          "raw_file": "raw/002_background_f00.png",
+          "w": 203,
+          "h": 394,
+          "dat_x": 386,
+          "dat_y": 12,
+          "rel_x": 386,
+          "rel_y": 12
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 5,
+      "name": "font1",
+      "type": "ScoreDigitsFont",
+      "frame_count": 10,
+      "unified_bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 22
+      },
+      "frames": [
+        {
+          "group_index": 5,
+          "frame_index": 0,
+          "raw_file": "raw/005_font1_f00.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 6,
+          "frame_index": 1,
+          "raw_file": "raw/006_font1_f01.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 7,
+          "frame_index": 2,
+          "raw_file": "raw/007_font1_f02.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 8,
+          "frame_index": 3,
+          "raw_file": "raw/008_font1_f03.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 9,
+          "frame_index": 4,
+          "raw_file": "raw/009_font1_f04.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 10,
+          "frame_index": 5,
+          "raw_file": "raw/010_font1_f05.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 11,
+          "frame_index": 6,
+          "raw_file": "raw/011_font1_f06.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 12,
+          "frame_index": 7,
+          "raw_file": "raw/012_font1_f07.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 13,
+          "frame_index": 8,
+          "raw_file": "raw/013_font1_f08.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 14,
+          "frame_index": 9,
+          "raw_file": "raw/014_font1_f09.png",
+          "w": 15,
+          "h": 22,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 107,
+      "name": "table",
+      "type": "TablePlayfield",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 365,
+        "h": 470
+      },
+      "frames": [
+        {
+          "group_index": 107,
+          "frame_index": 0,
+          "raw_file": "raw/107_table_f00.png",
+          "w": 365,
+          "h": 470,
+          "dat_x": 137,
+          "dat_y": 2,
+          "rel_x": 0,
+          "rel_y": 0
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 108,
+      "name": "ball",
+      "type": "TBall",
+      "frame_count": 7,
+      "unified_bbox": {
+        "x": 0,
+        "y": 0,
+        "w": 15,
+        "h": 15
+      },
+      "frames": [
+        {
+          "group_index": 108,
+          "frame_index": 0,
+          "raw_file": "raw/108_ball_f00.png",
+          "w": 9,
+          "h": 9,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 109,
+          "frame_index": 1,
+          "raw_file": "raw/109_ball_f01.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 110,
+          "frame_index": 2,
+          "raw_file": "raw/110_ball_f02.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 111,
+          "frame_index": 3,
+          "raw_file": "raw/111_ball_f03.png",
+          "w": 12,
+          "h": 12,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 112,
+          "frame_index": 4,
+          "raw_file": "raw/112_ball_f04.png",
+          "w": 13,
+          "h": 13,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 113,
+          "frame_index": 5,
+          "raw_file": "raw/113_ball_f05.png",
+          "w": 14,
+          "h": 14,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        },
+        {
+          "group_index": 114,
+          "frame_index": 6,
+          "raw_file": "raw/114_ball_f06.png",
+          "w": 15,
+          "h": 15,
+          "dat_x": 0,
+          "dat_y": 0,
+          "rel_x": 0,
+          "rel_y": 0
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 115,
+      "name": "lite1",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 176,
+        "y": 388,
+        "w": 13,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 115,
+          "frame_index": 0,
+          "raw_file": "raw/115_lite1_f00.png",
+          "w": 13,
+          "h": 13,
+          "dat_x": 313,
+          "dat_y": 390,
+          "rel_x": 176,
+          "rel_y": 388
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 116,
+      "name": "lite2",
+      "type": "TLight",
+      "frame_count": 3,
+      "unified_bbox": {
+        "x": 122,
+        "y": 47,
+        "w": 10,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 116,
+          "frame_index": 0,
+          "raw_file": "raw/116_lite2_f00.png",
+          "w": 10,
+          "h": 8,
+          "dat_x": 259,
+          "dat_y": 49,
+          "rel_x": 122,
+          "rel_y": 47
+        },
+        {
+          "group_index": 117,
+          "frame_index": 1,
+          "raw_file": "raw/117_lite2_f01.png",
+          "w": 10,
+          "h": 8,
+          "dat_x": 259,
+          "dat_y": 49,
+          "rel_x": 122,
+          "rel_y": 47
+        },
+        {
+          "group_index": 118,
+          "frame_index": 2,
+          "raw_file": "raw/118_lite2_f02.png",
+          "w": 10,
+          "h": 8,
+          "dat_x": 259,
+          "dat_y": 49,
+          "rel_x": 122,
+          "rel_y": 47
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/116_lite2_TLight/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/116_lite2_TLight/f01.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/116_lite2_TLight/f02.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 119,
+      "name": "lite3",
+      "type": "TLight",
+      "frame_count": 3,
+      "unified_bbox": {
+        "x": 247,
+        "y": 232,
+        "w": 12,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 119,
+          "frame_index": 0,
+          "raw_file": "raw/119_lite3_f00.png",
+          "w": 12,
+          "h": 12,
+          "dat_x": 384,
+          "dat_y": 234,
+          "rel_x": 247,
+          "rel_y": 232
+        },
+        {
+          "group_index": 120,
+          "frame_index": 1,
+          "raw_file": "raw/120_lite3_f01.png",
+          "w": 12,
+          "h": 12,
+          "dat_x": 384,
+          "dat_y": 234,
+          "rel_x": 247,
+          "rel_y": 232
+        },
+        {
+          "group_index": 121,
+          "frame_index": 2,
+          "raw_file": "raw/121_lite3_f02.png",
+          "w": 12,
+          "h": 12,
+          "dat_x": 384,
+          "dat_y": 234,
+          "rel_x": 247,
+          "rel_y": 232
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/119_lite3_TLight/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/119_lite3_TLight/f01.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/119_lite3_TLight/f02.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 122,
+      "name": "lite4",
+      "type": "TLight",
+      "frame_count": 3,
+      "unified_bbox": {
+        "x": 214,
+        "y": 86,
+        "w": 9,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 122,
+          "frame_index": 0,
+          "raw_file": "raw/122_lite4_f00.png",
+          "w": 9,
+          "h": 8,
+          "dat_x": 351,
+          "dat_y": 88,
+          "rel_x": 214,
+          "rel_y": 86
+        },
+        {
+          "group_index": 123,
+          "frame_index": 1,
+          "raw_file": "raw/123_lite4_f01.png",
+          "w": 9,
+          "h": 8,
+          "dat_x": 351,
+          "dat_y": 88,
+          "rel_x": 214,
+          "rel_y": 86
+        },
+        {
+          "group_index": 124,
+          "frame_index": 2,
+          "raw_file": "raw/124_lite4_f02.png",
+          "w": 9,
+          "h": 8,
+          "dat_x": 351,
+          "dat_y": 88,
+          "rel_x": 214,
+          "rel_y": 86
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/122_lite4_TLight/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/122_lite4_TLight/f01.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/122_lite4_TLight/f02.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 125,
+      "name": "lite5",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 211,
+        "y": 45,
+        "w": 8,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 125,
+          "frame_index": 0,
+          "raw_file": "raw/125_lite5_f00.png",
+          "w": 8,
+          "h": 8,
+          "dat_x": 348,
+          "dat_y": 47,
+          "rel_x": 211,
+          "rel_y": 45
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 126,
+      "name": "lite6",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 139,
+        "y": 52,
+        "w": 9,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 126,
+          "frame_index": 0,
+          "raw_file": "raw/126_lite6_f00.png",
+          "w": 9,
+          "h": 8,
+          "dat_x": 276,
+          "dat_y": 54,
+          "rel_x": 139,
+          "rel_y": 52
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 127,
+      "name": "lite7",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 268,
+        "y": 202,
+        "w": 9,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 127,
+          "frame_index": 0,
+          "raw_file": "raw/127_lite7_f00.png",
+          "w": 9,
+          "h": 10,
+          "dat_x": 405,
+          "dat_y": 204,
+          "rel_x": 268,
+          "rel_y": 202
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 128,
+      "name": "lite8",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 195,
+        "y": 50,
+        "w": 9,
+        "h": 6
+      },
+      "frames": [
+        {
+          "group_index": 128,
+          "frame_index": 0,
+          "raw_file": "raw/128_lite8_f00.png",
+          "w": 9,
+          "h": 6,
+          "dat_x": 332,
+          "dat_y": 52,
+          "rel_x": 195,
+          "rel_y": 50
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 129,
+      "name": "lite9",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 178,
+        "y": 47,
+        "w": 9,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 129,
+          "frame_index": 0,
+          "raw_file": "raw/129_lite9_f00.png",
+          "w": 9,
+          "h": 7,
+          "dat_x": 315,
+          "dat_y": 49,
+          "rel_x": 178,
+          "rel_y": 47
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 130,
+      "name": "lite10",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 161,
+        "y": 50,
+        "w": 9,
+        "h": 6
+      },
+      "frames": [
+        {
+          "group_index": 130,
+          "frame_index": 0,
+          "raw_file": "raw/130_lite10_f00.png",
+          "w": 9,
+          "h": 6,
+          "dat_x": 298,
+          "dat_y": 52,
+          "rel_x": 161,
+          "rel_y": 50
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 131,
+      "name": "lite11",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 168,
+        "y": 167,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 131,
+          "frame_index": 0,
+          "raw_file": "raw/131_lite11_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 305,
+          "dat_y": 169,
+          "rel_x": 168,
+          "rel_y": 167
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 132,
+      "name": "lite12",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 168,
+        "y": 156,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 132,
+          "frame_index": 0,
+          "raw_file": "raw/132_lite12_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 305,
+          "dat_y": 158,
+          "rel_x": 168,
+          "rel_y": 156
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 133,
+      "name": "lite13",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 168,
+        "y": 147,
+        "w": 10,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 133,
+          "frame_index": 0,
+          "raw_file": "raw/133_lite13_f00.png",
+          "w": 10,
+          "h": 8,
+          "dat_x": 305,
+          "dat_y": 149,
+          "rel_x": 168,
+          "rel_y": 147
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 134,
+      "name": "lite16",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 66,
+        "y": 313,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 134,
+          "frame_index": 0,
+          "raw_file": "raw/134_lite16_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 203,
+          "dat_y": 315,
+          "rel_x": 66,
+          "rel_y": 313
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 135,
+      "name": "lite17",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 49,
+        "y": 280,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 135,
+          "frame_index": 0,
+          "raw_file": "raw/135_lite17_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 186,
+          "dat_y": 282,
+          "rel_x": 49,
+          "rel_y": 280
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 136,
+      "name": "lite18",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 284,
+        "y": 280,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 136,
+          "frame_index": 0,
+          "raw_file": "raw/136_lite18_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 421,
+          "dat_y": 282,
+          "rel_x": 284,
+          "rel_y": 280
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 137,
+      "name": "lite19",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 247,
+        "y": 145,
+        "w": 8,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 137,
+          "frame_index": 0,
+          "raw_file": "raw/137_lite19_f00.png",
+          "w": 8,
+          "h": 7,
+          "dat_x": 384,
+          "dat_y": 147,
+          "rel_x": 247,
+          "rel_y": 145
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 138,
+      "name": "lite20",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 73,
+        "y": 118,
+        "w": 7,
+        "h": 6
+      },
+      "frames": [
+        {
+          "group_index": 138,
+          "frame_index": 0,
+          "raw_file": "raw/138_lite20_f00.png",
+          "w": 7,
+          "h": 6,
+          "dat_x": 210,
+          "dat_y": 120,
+          "rel_x": 73,
+          "rel_y": 118
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 139,
+      "name": "lite21",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 253,
+        "y": 115,
+        "w": 21,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 139,
+          "frame_index": 0,
+          "raw_file": "raw/139_lite21_f00.png",
+          "w": 21,
+          "h": 12,
+          "dat_x": 390,
+          "dat_y": 117,
+          "rel_x": 253,
+          "rel_y": 115
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 140,
+      "name": "lite22",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 257,
+        "y": 96,
+        "w": 20,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 140,
+          "frame_index": 0,
+          "raw_file": "raw/140_lite22_f00.png",
+          "w": 20,
+          "h": 7,
+          "dat_x": 394,
+          "dat_y": 98,
+          "rel_x": 257,
+          "rel_y": 96
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 141,
+      "name": "lite23",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 250,
+        "y": 75,
+        "w": 20,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 141,
+          "frame_index": 0,
+          "raw_file": "raw/141_lite23_f00.png",
+          "w": 20,
+          "h": 10,
+          "dat_x": 387,
+          "dat_y": 77,
+          "rel_x": 250,
+          "rel_y": 75
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 142,
+      "name": "lite24",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 238,
+        "y": 58,
+        "w": 18,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 142,
+          "frame_index": 0,
+          "raw_file": "raw/142_lite24_f00.png",
+          "w": 18,
+          "h": 12,
+          "dat_x": 375,
+          "dat_y": 60,
+          "rel_x": 238,
+          "rel_y": 58
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 143,
+      "name": "lite25",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 234,
+        "y": 153,
+        "w": 13,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 143,
+          "frame_index": 0,
+          "raw_file": "raw/143_lite25_f00.png",
+          "w": 13,
+          "h": 14,
+          "dat_x": 371,
+          "dat_y": 155,
+          "rel_x": 234,
+          "rel_y": 153
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 144,
+      "name": "lite26",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 224,
+        "y": 166,
+        "w": 13,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 144,
+          "frame_index": 0,
+          "raw_file": "raw/144_lite26_f00.png",
+          "w": 13,
+          "h": 14,
+          "dat_x": 361,
+          "dat_y": 168,
+          "rel_x": 224,
+          "rel_y": 166
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 145,
+      "name": "lite27",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 90,
+        "y": 280,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 145,
+          "frame_index": 0,
+          "raw_file": "raw/145_lite27_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 227,
+          "dat_y": 282,
+          "rel_x": 90,
+          "rel_y": 280
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 146,
+      "name": "lite28",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 264,
+        "y": 280,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 146,
+          "frame_index": 0,
+          "raw_file": "raw/146_lite28_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 401,
+          "dat_y": 282,
+          "rel_x": 264,
+          "rel_y": 280
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 147,
+      "name": "lite29",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 290,
+        "y": 343,
+        "w": 12,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 147,
+          "frame_index": 0,
+          "raw_file": "raw/147_lite29_f00.png",
+          "w": 12,
+          "h": 14,
+          "dat_x": 427,
+          "dat_y": 345,
+          "rel_x": 290,
+          "rel_y": 343
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 148,
+      "name": "lite30",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 43,
+        "y": 323,
+        "w": 12,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 148,
+          "frame_index": 0,
+          "raw_file": "raw/148_lite30_f00.png",
+          "w": 12,
+          "h": 14,
+          "dat_x": 180,
+          "dat_y": 325,
+          "rel_x": 43,
+          "rel_y": 323
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 149,
+      "name": "lite38",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 206,
+        "y": 111,
+        "w": 9,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 149,
+          "frame_index": 0,
+          "raw_file": "raw/149_lite38_f00.png",
+          "w": 9,
+          "h": 7,
+          "dat_x": 343,
+          "dat_y": 113,
+          "rel_x": 206,
+          "rel_y": 111
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 150,
+      "name": "lite39",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 222,
+        "y": 111,
+        "w": 9,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 150,
+          "frame_index": 0,
+          "raw_file": "raw/150_lite39_f00.png",
+          "w": 9,
+          "h": 8,
+          "dat_x": 359,
+          "dat_y": 113,
+          "rel_x": 222,
+          "rel_y": 111
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 151,
+      "name": "lite40",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 214,
+        "y": 122,
+        "w": 9,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 151,
+          "frame_index": 0,
+          "raw_file": "raw/151_lite40_f00.png",
+          "w": 9,
+          "h": 7,
+          "dat_x": 351,
+          "dat_y": 124,
+          "rel_x": 214,
+          "rel_y": 122
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 152,
+      "name": "lite44",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 162,
+        "y": 225,
+        "w": 10,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 152,
+          "frame_index": 0,
+          "raw_file": "raw/152_lite44_f00.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 299,
+          "dat_y": 227,
+          "rel_x": 162,
+          "rel_y": 225
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 153,
+      "name": "lite45",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 139,
+        "y": 241,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 153,
+          "frame_index": 0,
+          "raw_file": "raw/153_lite45_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 276,
+          "dat_y": 243,
+          "rel_x": 139,
+          "rel_y": 241
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 154,
+      "name": "lite46",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 132,
+        "y": 268,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 154,
+          "frame_index": 0,
+          "raw_file": "raw/154_lite46_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 269,
+          "dat_y": 270,
+          "rel_x": 132,
+          "rel_y": 268
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 155,
+      "name": "lite47",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 145,
+        "y": 295,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 155,
+          "frame_index": 0,
+          "raw_file": "raw/155_lite47_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 282,
+          "dat_y": 297,
+          "rel_x": 145,
+          "rel_y": 295
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 156,
+      "name": "lite48",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 177,
+        "y": 307,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 156,
+          "frame_index": 0,
+          "raw_file": "raw/156_lite48_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 314,
+          "dat_y": 309,
+          "rel_x": 177,
+          "rel_y": 307
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 157,
+      "name": "lite49",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 209,
+        "y": 295,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 157,
+          "frame_index": 0,
+          "raw_file": "raw/157_lite49_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 346,
+          "dat_y": 297,
+          "rel_x": 209,
+          "rel_y": 295
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 158,
+      "name": "lite50",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 223,
+        "y": 269,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 158,
+          "frame_index": 0,
+          "raw_file": "raw/158_lite50_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 360,
+          "dat_y": 271,
+          "rel_x": 223,
+          "rel_y": 269
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 159,
+      "name": "lite51",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 215,
+        "y": 241,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 159,
+          "frame_index": 0,
+          "raw_file": "raw/159_lite51_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 352,
+          "dat_y": 243,
+          "rel_x": 215,
+          "rel_y": 241
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 160,
+      "name": "lite52",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 192,
+        "y": 225,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 160,
+          "frame_index": 0,
+          "raw_file": "raw/160_lite52_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 329,
+          "dat_y": 227,
+          "rel_x": 192,
+          "rel_y": 225
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 161,
+      "name": "lite54",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 142,
+        "y": 190,
+        "w": 10,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 161,
+          "frame_index": 0,
+          "raw_file": "raw/161_lite54_f00.png",
+          "w": 10,
+          "h": 12,
+          "dat_x": 279,
+          "dat_y": 192,
+          "rel_x": 142,
+          "rel_y": 190
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 162,
+      "name": "lite55",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 146,
+        "y": 201,
+        "w": 10,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 162,
+          "frame_index": 0,
+          "raw_file": "raw/162_lite55_f00.png",
+          "w": 10,
+          "h": 12,
+          "dat_x": 283,
+          "dat_y": 203,
+          "rel_x": 146,
+          "rel_y": 201
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 163,
+      "name": "lite56",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 152,
+        "y": 213,
+        "w": 10,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 163,
+          "frame_index": 0,
+          "raw_file": "raw/163_lite56_f00.png",
+          "w": 10,
+          "h": 12,
+          "dat_x": 289,
+          "dat_y": 215,
+          "rel_x": 152,
+          "rel_y": 213
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 164,
+      "name": "lite58",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 240,
+        "y": 173,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 164,
+          "frame_index": 0,
+          "raw_file": "raw/164_lite58_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 377,
+          "dat_y": 175,
+          "rel_x": 240,
+          "rel_y": 173
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 165,
+      "name": "lite59",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 235,
+        "y": 186,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 165,
+          "frame_index": 0,
+          "raw_file": "raw/165_lite59_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 372,
+          "dat_y": 188,
+          "rel_x": 235,
+          "rel_y": 186
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 166,
+      "name": "lite60",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 235,
+        "y": 202,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 166,
+          "frame_index": 0,
+          "raw_file": "raw/166_lite60_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 372,
+          "dat_y": 204,
+          "rel_x": 235,
+          "rel_y": 202
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 167,
+      "name": "lite61",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 241,
+        "y": 215,
+        "w": 10,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 167,
+          "frame_index": 0,
+          "raw_file": "raw/167_lite61_f00.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 378,
+          "dat_y": 217,
+          "rel_x": 241,
+          "rel_y": 215
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 168,
+      "name": "lite62",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 177,
+        "y": 263,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 168,
+          "frame_index": 0,
+          "raw_file": "raw/168_lite62_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 314,
+          "dat_y": 265,
+          "rel_x": 177,
+          "rel_y": 263
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 169,
+      "name": "lite63",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 157,
+        "y": 72,
+        "w": 9,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 169,
+          "frame_index": 0,
+          "raw_file": "raw/169_lite63_f00.png",
+          "w": 9,
+          "h": 7,
+          "dat_x": 294,
+          "dat_y": 74,
+          "rel_x": 157,
+          "rel_y": 72
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 170,
+      "name": "lite64",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 146,
+        "y": 77,
+        "w": 9,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 170,
+          "frame_index": 0,
+          "raw_file": "raw/170_lite64_f00.png",
+          "w": 9,
+          "h": 7,
+          "dat_x": 283,
+          "dat_y": 79,
+          "rel_x": 146,
+          "rel_y": 77
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 171,
+      "name": "lite65",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 137,
+        "y": 81,
+        "w": 9,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 171,
+          "frame_index": 0,
+          "raw_file": "raw/171_lite65_f00.png",
+          "w": 9,
+          "h": 7,
+          "dat_x": 274,
+          "dat_y": 83,
+          "rel_x": 137,
+          "rel_y": 81
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 172,
+      "name": "lite66",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 125,
+        "y": 84,
+        "w": 9,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 172,
+          "frame_index": 0,
+          "raw_file": "raw/172_lite66_f00.png",
+          "w": 9,
+          "h": 7,
+          "dat_x": 262,
+          "dat_y": 86,
+          "rel_x": 125,
+          "rel_y": 84
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 173,
+      "name": "lite67",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 301,
+        "y": 233,
+        "w": 19,
+        "h": 16
+      },
+      "frames": [
+        {
+          "group_index": 173,
+          "frame_index": 0,
+          "raw_file": "raw/173_lite67_f00.png",
+          "w": 19,
+          "h": 16,
+          "dat_x": 438,
+          "dat_y": 235,
+          "rel_x": 301,
+          "rel_y": 233
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 174,
+      "name": "lite68",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 294,
+        "y": 181,
+        "w": 18,
+        "h": 15
+      },
+      "frames": [
+        {
+          "group_index": 174,
+          "frame_index": 0,
+          "raw_file": "raw/174_lite68_f00.png",
+          "w": 18,
+          "h": 15,
+          "dat_x": 431,
+          "dat_y": 183,
+          "rel_x": 294,
+          "rel_y": 181
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 175,
+      "name": "lite69",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 288,
+        "y": 135,
+        "w": 17,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 175,
+          "frame_index": 0,
+          "raw_file": "raw/175_lite69_f00.png",
+          "w": 17,
+          "h": 13,
+          "dat_x": 425,
+          "dat_y": 137,
+          "rel_x": 288,
+          "rel_y": 135
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 176,
+      "name": "lite70",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 83,
+        "y": 44,
+        "w": 8,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 176,
+          "frame_index": 0,
+          "raw_file": "raw/176_lite70_f00.png",
+          "w": 8,
+          "h": 7,
+          "dat_x": 220,
+          "dat_y": 46,
+          "rel_x": 83,
+          "rel_y": 44
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 177,
+      "name": "lite71",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 104,
+        "y": 30,
+        "w": 8,
+        "h": 6
+      },
+      "frames": [
+        {
+          "group_index": 177,
+          "frame_index": 0,
+          "raw_file": "raw/177_lite71_f00.png",
+          "w": 8,
+          "h": 6,
+          "dat_x": 241,
+          "dat_y": 32,
+          "rel_x": 104,
+          "rel_y": 30
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 178,
+      "name": "lite72",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 118,
+        "y": 35,
+        "w": 9,
+        "h": 6
+      },
+      "frames": [
+        {
+          "group_index": 178,
+          "frame_index": 0,
+          "raw_file": "raw/178_lite72_f00.png",
+          "w": 9,
+          "h": 6,
+          "dat_x": 255,
+          "dat_y": 37,
+          "rel_x": 118,
+          "rel_y": 35
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 179,
+      "name": "lite77",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 108,
+        "y": 259,
+        "w": 15,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 179,
+          "frame_index": 0,
+          "raw_file": "raw/179_lite77_f00.png",
+          "w": 15,
+          "h": 14,
+          "dat_x": 245,
+          "dat_y": 261,
+          "rel_x": 108,
+          "rel_y": 259
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 180,
+      "name": "lite84",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 96,
+        "y": 278,
+        "w": 33,
+        "h": 68
+      },
+      "frames": [
+        {
+          "group_index": 180,
+          "frame_index": 0,
+          "raw_file": "raw/180_lite84_f00.png",
+          "w": 33,
+          "h": 68,
+          "dat_x": 233,
+          "dat_y": 280,
+          "rel_x": 96,
+          "rel_y": 278
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 181,
+      "name": "lite85",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 236,
+        "y": 278,
+        "w": 33,
+        "h": 68
+      },
+      "frames": [
+        {
+          "group_index": 181,
+          "frame_index": 0,
+          "raw_file": "raw/181_lite85_f00.png",
+          "w": 33,
+          "h": 68,
+          "dat_x": 373,
+          "dat_y": 280,
+          "rel_x": 236,
+          "rel_y": 278
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 182,
+      "name": "lite101",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 106,
+        "y": 218,
+        "w": 10,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 182,
+          "frame_index": 0,
+          "raw_file": "raw/182_lite101_f00.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 243,
+          "dat_y": 220,
+          "rel_x": 106,
+          "rel_y": 218
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 183,
+      "name": "lite102",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 105,
+        "y": 229,
+        "w": 10,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 183,
+          "frame_index": 0,
+          "raw_file": "raw/183_lite102_f00.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 242,
+          "dat_y": 231,
+          "rel_x": 105,
+          "rel_y": 229
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 184,
+      "name": "lite103",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 104,
+        "y": 240,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 184,
+          "frame_index": 0,
+          "raw_file": "raw/184_lite103_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 241,
+          "dat_y": 242,
+          "rel_x": 104,
+          "rel_y": 240
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 185,
+      "name": "lite104",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 97,
+        "y": 102,
+        "w": 9,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 185,
+          "frame_index": 0,
+          "raw_file": "raw/185_lite104_f00.png",
+          "w": 9,
+          "h": 8,
+          "dat_x": 234,
+          "dat_y": 104,
+          "rel_x": 97,
+          "rel_y": 102
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 186,
+      "name": "lite105",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 96,
+        "y": 112,
+        "w": 9,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 186,
+          "frame_index": 0,
+          "raw_file": "raw/186_lite105_f00.png",
+          "w": 9,
+          "h": 8,
+          "dat_x": 233,
+          "dat_y": 114,
+          "rel_x": 96,
+          "rel_y": 112
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 187,
+      "name": "lite106",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 98,
+        "y": 121,
+        "w": 9,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 187,
+          "frame_index": 0,
+          "raw_file": "raw/187_lite106_f00.png",
+          "w": 9,
+          "h": 7,
+          "dat_x": 235,
+          "dat_y": 123,
+          "rel_x": 98,
+          "rel_y": 121
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 188,
+      "name": "lite107",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 222,
+        "y": 86,
+        "w": 9,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 188,
+          "frame_index": 0,
+          "raw_file": "raw/188_lite107_f00.png",
+          "w": 9,
+          "h": 7,
+          "dat_x": 359,
+          "dat_y": 88,
+          "rel_x": 222,
+          "rel_y": 86
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 189,
+      "name": "lite108",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 226,
+        "y": 93,
+        "w": 10,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 189,
+          "frame_index": 0,
+          "raw_file": "raw/189_lite108_f00.png",
+          "w": 10,
+          "h": 7,
+          "dat_x": 363,
+          "dat_y": 95,
+          "rel_x": 226,
+          "rel_y": 93
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 190,
+      "name": "lite109",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 230,
+        "y": 101,
+        "w": 9,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 190,
+          "frame_index": 0,
+          "raw_file": "raw/190_lite109_f00.png",
+          "w": 9,
+          "h": 8,
+          "dat_x": 367,
+          "dat_y": 103,
+          "rel_x": 230,
+          "rel_y": 101
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 191,
+      "name": "lite110",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 223,
+        "y": 146,
+        "w": 9,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 191,
+          "frame_index": 0,
+          "raw_file": "raw/191_lite110_f00.png",
+          "w": 9,
+          "h": 9,
+          "dat_x": 360,
+          "dat_y": 148,
+          "rel_x": 223,
+          "rel_y": 146
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 192,
+      "name": "lite130",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 214,
+        "y": 179,
+        "w": 14,
+        "h": 15
+      },
+      "frames": [
+        {
+          "group_index": 192,
+          "frame_index": 0,
+          "raw_file": "raw/192_lite130_f00.png",
+          "w": 14,
+          "h": 15,
+          "dat_x": 351,
+          "dat_y": 181,
+          "rel_x": 214,
+          "rel_y": 179
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 193,
+      "name": "lite131",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 282,
+        "y": 94,
+        "w": 17,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 193,
+          "frame_index": 0,
+          "raw_file": "raw/193_lite131_f00.png",
+          "w": 17,
+          "h": 12,
+          "dat_x": 419,
+          "dat_y": 96,
+          "rel_x": 282,
+          "rel_y": 94
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 194,
+      "name": "lite132",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 270,
+        "y": 62,
+        "w": 14,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 194,
+          "frame_index": 0,
+          "raw_file": "raw/194_lite132_f00.png",
+          "w": 14,
+          "h": 14,
+          "dat_x": 407,
+          "dat_y": 64,
+          "rel_x": 270,
+          "rel_y": 62
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 195,
+      "name": "lite133",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 243,
+        "y": 39,
+        "w": 16,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 195,
+          "frame_index": 0,
+          "raw_file": "raw/195_lite133_f00.png",
+          "w": 16,
+          "h": 13,
+          "dat_x": 380,
+          "dat_y": 41,
+          "rel_x": 243,
+          "rel_y": 39
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 196,
+      "name": "lite144",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 177,
+        "y": 223,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 196,
+          "frame_index": 0,
+          "raw_file": "raw/196_lite144_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 314,
+          "dat_y": 225,
+          "rel_x": 177,
+          "rel_y": 223
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 197,
+      "name": "lite145",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 205,
+        "y": 232,
+        "w": 10,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 197,
+          "frame_index": 0,
+          "raw_file": "raw/197_lite145_f00.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 342,
+          "dat_y": 234,
+          "rel_x": 205,
+          "rel_y": 232
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 198,
+      "name": "lite146",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 221,
+        "y": 254,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 198,
+          "frame_index": 0,
+          "raw_file": "raw/198_lite146_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 358,
+          "dat_y": 256,
+          "rel_x": 221,
+          "rel_y": 254
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 199,
+      "name": "lite147",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 217,
+        "y": 283,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 199,
+          "frame_index": 0,
+          "raw_file": "raw/199_lite147_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 354,
+          "dat_y": 285,
+          "rel_x": 217,
+          "rel_y": 283
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 200,
+      "name": "lite148",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 194,
+        "y": 303,
+        "w": 11,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 200,
+          "frame_index": 0,
+          "raw_file": "raw/200_lite148_f00.png",
+          "w": 11,
+          "h": 12,
+          "dat_x": 331,
+          "dat_y": 305,
+          "rel_x": 194,
+          "rel_y": 303
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 201,
+      "name": "lite149",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 159,
+        "y": 302,
+        "w": 11,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 201,
+          "frame_index": 0,
+          "raw_file": "raw/201_lite149_f00.png",
+          "w": 11,
+          "h": 12,
+          "dat_x": 296,
+          "dat_y": 304,
+          "rel_x": 159,
+          "rel_y": 302
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 202,
+      "name": "lite150",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 136,
+        "y": 282,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 202,
+          "frame_index": 0,
+          "raw_file": "raw/202_lite150_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 273,
+          "dat_y": 284,
+          "rel_x": 136,
+          "rel_y": 282
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 203,
+      "name": "lite151",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 133,
+        "y": 253,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 203,
+          "frame_index": 0,
+          "raw_file": "raw/203_lite151_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 270,
+          "dat_y": 255,
+          "rel_x": 133,
+          "rel_y": 253
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 204,
+      "name": "lite152",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 149,
+        "y": 231,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 204,
+          "frame_index": 0,
+          "raw_file": "raw/204_lite152_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 286,
+          "dat_y": 233,
+          "rel_x": 149,
+          "rel_y": 231
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 205,
+      "name": "lite154",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 172,
+        "y": 236,
+        "w": 10,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 205,
+          "frame_index": 0,
+          "raw_file": "raw/205_lite154_f00.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 309,
+          "dat_y": 238,
+          "rel_x": 172,
+          "rel_y": 236
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 206,
+      "name": "lite155",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 192,
+        "y": 239,
+        "w": 10,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 206,
+          "frame_index": 0,
+          "raw_file": "raw/206_lite155_f00.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 329,
+          "dat_y": 241,
+          "rel_x": 192,
+          "rel_y": 239
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 207,
+      "name": "lite156",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 204,
+        "y": 254,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 207,
+          "frame_index": 0,
+          "raw_file": "raw/207_lite156_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 341,
+          "dat_y": 256,
+          "rel_x": 204,
+          "rel_y": 254
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 208,
+      "name": "lite157",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 206,
+        "y": 271,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 208,
+          "frame_index": 0,
+          "raw_file": "raw/208_lite157_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 343,
+          "dat_y": 273,
+          "rel_x": 206,
+          "rel_y": 271
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 209,
+      "name": "lite158",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 193,
+        "y": 287,
+        "w": 12,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 209,
+          "frame_index": 0,
+          "raw_file": "raw/209_lite158_f00.png",
+          "w": 12,
+          "h": 11,
+          "dat_x": 330,
+          "dat_y": 289,
+          "rel_x": 193,
+          "rel_y": 287
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 210,
+      "name": "lite159",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 171,
+        "y": 291,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 210,
+          "frame_index": 0,
+          "raw_file": "raw/210_lite159_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 308,
+          "dat_y": 293,
+          "rel_x": 171,
+          "rel_y": 291
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 211,
+      "name": "lite160",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 151,
+        "y": 279,
+        "w": 12,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 211,
+          "frame_index": 0,
+          "raw_file": "raw/211_lite160_f00.png",
+          "w": 12,
+          "h": 11,
+          "dat_x": 288,
+          "dat_y": 281,
+          "rel_x": 151,
+          "rel_y": 279
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 212,
+      "name": "lite161",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 147,
+        "y": 261,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 212,
+          "frame_index": 0,
+          "raw_file": "raw/212_lite161_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 284,
+          "dat_y": 263,
+          "rel_x": 147,
+          "rel_y": 261
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 213,
+      "name": "lite162",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 155,
+        "y": 245,
+        "w": 10,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 213,
+          "frame_index": 0,
+          "raw_file": "raw/213_lite162_f00.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 292,
+          "dat_y": 247,
+          "rel_x": 155,
+          "rel_y": 245
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 214,
+      "name": "lite169",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 53,
+        "y": 181,
+        "w": 8,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 214,
+          "frame_index": 0,
+          "raw_file": "raw/214_lite169_f00.png",
+          "w": 8,
+          "h": 7,
+          "dat_x": 190,
+          "dat_y": 183,
+          "rel_x": 53,
+          "rel_y": 181
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 215,
+      "name": "lite170",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 69,
+        "y": 185,
+        "w": 8,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 215,
+          "frame_index": 0,
+          "raw_file": "raw/215_lite170_f00.png",
+          "w": 8,
+          "h": 7,
+          "dat_x": 206,
+          "dat_y": 187,
+          "rel_x": 69,
+          "rel_y": 185
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 216,
+      "name": "lite171",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 85,
+        "y": 188,
+        "w": 8,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 216,
+          "frame_index": 0,
+          "raw_file": "raw/216_lite171_f00.png",
+          "w": 8,
+          "h": 7,
+          "dat_x": 222,
+          "dat_y": 190,
+          "rel_x": 85,
+          "rel_y": 188
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 217,
+      "name": "lite185",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 287,
+        "y": 65,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 217,
+          "frame_index": 0,
+          "raw_file": "raw/217_lite185_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 424,
+          "dat_y": 67,
+          "rel_x": 287,
+          "rel_y": 65
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 218,
+      "name": "lite186",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 267,
+        "y": 45,
+        "w": 11,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 218,
+          "frame_index": 0,
+          "raw_file": "raw/218_lite186_f00.png",
+          "w": 11,
+          "h": 8,
+          "dat_x": 404,
+          "dat_y": 47,
+          "rel_x": 267,
+          "rel_y": 45
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 219,
+      "name": "lite187",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 240,
+        "y": 29,
+        "w": 11,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 219,
+          "frame_index": 0,
+          "raw_file": "raw/219_lite187_f00.png",
+          "w": 11,
+          "h": 7,
+          "dat_x": 377,
+          "dat_y": 31,
+          "rel_x": 240,
+          "rel_y": 29
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 220,
+      "name": "lite188",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 212,
+        "y": 20,
+        "w": 11,
+        "h": 6
+      },
+      "frames": [
+        {
+          "group_index": 220,
+          "frame_index": 0,
+          "raw_file": "raw/220_lite188_f00.png",
+          "w": 11,
+          "h": 6,
+          "dat_x": 349,
+          "dat_y": 22,
+          "rel_x": 212,
+          "rel_y": 20
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 221,
+      "name": "lite189",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 187,
+        "y": 15,
+        "w": 10,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 221,
+          "frame_index": 0,
+          "raw_file": "raw/221_lite189_f00.png",
+          "w": 10,
+          "h": 7,
+          "dat_x": 324,
+          "dat_y": 17,
+          "rel_x": 187,
+          "rel_y": 15
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 222,
+      "name": "lite190",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 67,
+        "y": 72,
+        "w": 7,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 222,
+          "frame_index": 0,
+          "raw_file": "raw/222_lite190_f00.png",
+          "w": 7,
+          "h": 8,
+          "dat_x": 204,
+          "dat_y": 74,
+          "rel_x": 67,
+          "rel_y": 72
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 223,
+      "name": "lite191",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 77,
+        "y": 53,
+        "w": 11,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 223,
+          "frame_index": 0,
+          "raw_file": "raw/223_lite191_f00.png",
+          "w": 11,
+          "h": 9,
+          "dat_x": 214,
+          "dat_y": 55,
+          "rel_x": 77,
+          "rel_y": 53
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 225,
+      "name": "lite193",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 137,
+        "y": 21,
+        "w": 11,
+        "h": 6
+      },
+      "frames": [
+        {
+          "group_index": 225,
+          "frame_index": 0,
+          "raw_file": "raw/225_lite193_f00.png",
+          "w": 11,
+          "h": 6,
+          "dat_x": 274,
+          "dat_y": 23,
+          "rel_x": 137,
+          "rel_y": 21
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 226,
+      "name": "lite194",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 168,
+        "y": 15,
+        "w": 10,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 226,
+          "frame_index": 0,
+          "raw_file": "raw/226_lite194_f00.png",
+          "w": 10,
+          "h": 7,
+          "dat_x": 305,
+          "dat_y": 17,
+          "rel_x": 168,
+          "rel_y": 15
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 227,
+      "name": "lite195",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 282,
+        "y": 205,
+        "w": 9,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 227,
+          "frame_index": 0,
+          "raw_file": "raw/227_lite195_f00.png",
+          "w": 9,
+          "h": 10,
+          "dat_x": 419,
+          "dat_y": 207,
+          "rel_x": 282,
+          "rel_y": 205
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 228,
+      "name": "lite196",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 42,
+        "y": 252,
+        "w": 10,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 228,
+          "frame_index": 0,
+          "raw_file": "raw/228_lite196_f00.png",
+          "w": 10,
+          "h": 11,
+          "dat_x": 179,
+          "dat_y": 254,
+          "rel_x": 42,
+          "rel_y": 252
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 229,
+      "name": "lite198",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 59,
+        "y": 158,
+        "w": 10,
+        "h": 8
+      },
+      "frames": [
+        {
+          "group_index": 229,
+          "frame_index": 0,
+          "raw_file": "raw/229_lite198_f00.png",
+          "w": 10,
+          "h": 8,
+          "dat_x": 196,
+          "dat_y": 160,
+          "rel_x": 59,
+          "rel_y": 158
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 230,
+      "name": "lite199",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 110,
+        "y": 378,
+        "w": 12,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 230,
+          "frame_index": 0,
+          "raw_file": "raw/230_lite199_f00.png",
+          "w": 12,
+          "h": 13,
+          "dat_x": 247,
+          "dat_y": 380,
+          "rel_x": 110,
+          "rel_y": 378
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 231,
+      "name": "lite200",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 243,
+        "y": 378,
+        "w": 12,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 231,
+          "frame_index": 0,
+          "raw_file": "raw/231_lite200_f00.png",
+          "w": 12,
+          "h": 13,
+          "dat_x": 380,
+          "dat_y": 380,
+          "rel_x": 243,
+          "rel_y": 378
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 232,
+      "name": "lite300",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 224,
+        "y": 306,
+        "w": 15,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 232,
+          "frame_index": 0,
+          "raw_file": "raw/232_lite300_f00.png",
+          "w": 15,
+          "h": 12,
+          "dat_x": 361,
+          "dat_y": 308,
+          "rel_x": 224,
+          "rel_y": 306
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 233,
+      "name": "lite301",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 282,
+        "y": 264,
+        "w": 13,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 233,
+          "frame_index": 0,
+          "raw_file": "raw/233_lite301_f00.png",
+          "w": 13,
+          "h": 14,
+          "dat_x": 419,
+          "dat_y": 266,
+          "rel_x": 282,
+          "rel_y": 264
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 234,
+      "name": "lite302",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 262,
+        "y": 264,
+        "w": 14,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 234,
+          "frame_index": 0,
+          "raw_file": "raw/234_lite302_f00.png",
+          "w": 14,
+          "h": 14,
+          "dat_x": 399,
+          "dat_y": 266,
+          "rel_x": 262,
+          "rel_y": 264
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 235,
+      "name": "lite303",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 225,
+        "y": 210,
+        "w": 13,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 235,
+          "frame_index": 0,
+          "raw_file": "raw/235_lite303_f00.png",
+          "w": 13,
+          "h": 11,
+          "dat_x": 362,
+          "dat_y": 212,
+          "rel_x": 225,
+          "rel_y": 210
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 236,
+      "name": "lite304",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 211,
+        "y": 192,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 236,
+          "frame_index": 0,
+          "raw_file": "raw/236_lite304_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 348,
+          "dat_y": 194,
+          "rel_x": 211,
+          "rel_y": 192
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 237,
+      "name": "lite305",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 255,
+        "y": 145,
+        "w": 12,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 237,
+          "frame_index": 0,
+          "raw_file": "raw/237_lite305_f00.png",
+          "w": 12,
+          "h": 11,
+          "dat_x": 392,
+          "dat_y": 147,
+          "rel_x": 255,
+          "rel_y": 145
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 238,
+      "name": "lite306",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 216,
+        "y": 101,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 238,
+          "frame_index": 0,
+          "raw_file": "raw/238_lite306_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 353,
+          "dat_y": 103,
+          "rel_x": 216,
+          "rel_y": 101
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 239,
+      "name": "lite307",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 198,
+        "y": 39,
+        "w": 11,
+        "h": 7
+      },
+      "frames": [
+        {
+          "group_index": 239,
+          "frame_index": 0,
+          "raw_file": "raw/239_lite307_f00.png",
+          "w": 11,
+          "h": 7,
+          "dat_x": 335,
+          "dat_y": 41,
+          "rel_x": 198,
+          "rel_y": 39
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 240,
+      "name": "lite308",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 104,
+        "y": 56,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 240,
+          "frame_index": 0,
+          "raw_file": "raw/240_lite308_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 241,
+          "dat_y": 58,
+          "rel_x": 104,
+          "rel_y": 56
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 241,
+      "name": "lite309",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 139,
+        "y": 90,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 241,
+          "frame_index": 0,
+          "raw_file": "raw/241_lite309_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 276,
+          "dat_y": 92,
+          "rel_x": 139,
+          "rel_y": 90
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 242,
+      "name": "lite310",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 112,
+        "y": 94,
+        "w": 10,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 242,
+          "frame_index": 0,
+          "raw_file": "raw/242_lite310_f00.png",
+          "w": 10,
+          "h": 9,
+          "dat_x": 249,
+          "dat_y": 96,
+          "rel_x": 112,
+          "rel_y": 94
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 243,
+      "name": "lite311",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 148,
+        "y": 114,
+        "w": 13,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 243,
+          "frame_index": 0,
+          "raw_file": "raw/243_lite311_f00.png",
+          "w": 13,
+          "h": 9,
+          "dat_x": 285,
+          "dat_y": 116,
+          "rel_x": 148,
+          "rel_y": 114
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 244,
+      "name": "lite312",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 75,
+        "y": 87,
+        "w": 11,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 244,
+          "frame_index": 0,
+          "raw_file": "raw/244_lite312_f00.png",
+          "w": 11,
+          "h": 10,
+          "dat_x": 212,
+          "dat_y": 89,
+          "rel_x": 75,
+          "rel_y": 87
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 245,
+      "name": "lite313",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 106,
+        "y": 111,
+        "w": 13,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 245,
+          "frame_index": 0,
+          "raw_file": "raw/245_lite313_f00.png",
+          "w": 13,
+          "h": 9,
+          "dat_x": 243,
+          "dat_y": 113,
+          "rel_x": 106,
+          "rel_y": 111
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 246,
+      "name": "lite314",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 147,
+        "y": 156,
+        "w": 13,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 246,
+          "frame_index": 0,
+          "raw_file": "raw/246_lite314_f00.png",
+          "w": 13,
+          "h": 9,
+          "dat_x": 284,
+          "dat_y": 158,
+          "rel_x": 147,
+          "rel_y": 156
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 247,
+      "name": "lite315",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 178,
+        "y": 152,
+        "w": 11,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 247,
+          "frame_index": 0,
+          "raw_file": "raw/247_lite315_f00.png",
+          "w": 11,
+          "h": 11,
+          "dat_x": 315,
+          "dat_y": 154,
+          "rel_x": 178,
+          "rel_y": 152
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 248,
+      "name": "lite316",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 60,
+        "y": 169,
+        "w": 12,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 248,
+          "frame_index": 0,
+          "raw_file": "raw/248_lite316_f00.png",
+          "w": 12,
+          "h": 12,
+          "dat_x": 197,
+          "dat_y": 171,
+          "rel_x": 60,
+          "rel_y": 169
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 249,
+      "name": "lite317",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 153,
+        "y": 193,
+        "w": 12,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 249,
+          "frame_index": 0,
+          "raw_file": "raw/249_lite317_f00.png",
+          "w": 12,
+          "h": 10,
+          "dat_x": 290,
+          "dat_y": 195,
+          "rel_x": 153,
+          "rel_y": 193
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 250,
+      "name": "lite318",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 114,
+        "y": 203,
+        "w": 11,
+        "h": 12
+      },
+      "frames": [
+        {
+          "group_index": 250,
+          "frame_index": 0,
+          "raw_file": "raw/250_lite318_f00.png",
+          "w": 11,
+          "h": 12,
+          "dat_x": 251,
+          "dat_y": 205,
+          "rel_x": 114,
+          "rel_y": 203
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 251,
+      "name": "lite319",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 117,
+        "y": 232,
+        "w": 12,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 251,
+          "frame_index": 0,
+          "raw_file": "raw/251_lite319_f00.png",
+          "w": 12,
+          "h": 11,
+          "dat_x": 254,
+          "dat_y": 234,
+          "rel_x": 117,
+          "rel_y": 232
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 252,
+      "name": "lite320",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 49,
+        "y": 264,
+        "w": 14,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 252,
+          "frame_index": 0,
+          "raw_file": "raw/252_lite320_f00.png",
+          "w": 14,
+          "h": 14,
+          "dat_x": 186,
+          "dat_y": 266,
+          "rel_x": 49,
+          "rel_y": 264
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 253,
+      "name": "lite321",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 90,
+        "y": 261,
+        "w": 12,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 253,
+          "frame_index": 0,
+          "raw_file": "raw/253_lite321_f00.png",
+          "w": 12,
+          "h": 13,
+          "dat_x": 227,
+          "dat_y": 263,
+          "rel_x": 90,
+          "rel_y": 261
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 254,
+      "name": "lite322",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 125,
+        "y": 304,
+        "w": 15,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 254,
+          "frame_index": 0,
+          "raw_file": "raw/254_lite322_f00.png",
+          "w": 15,
+          "h": 13,
+          "dat_x": 262,
+          "dat_y": 306,
+          "rel_x": 125,
+          "rel_y": 304
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 255,
+      "name": "literoll179",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 98,
+        "y": 188,
+        "w": 27,
+        "h": 17
+      },
+      "frames": [
+        {
+          "group_index": 255,
+          "frame_index": 0,
+          "raw_file": "raw/255_literoll179_f00.png",
+          "w": 27,
+          "h": 17,
+          "dat_x": 235,
+          "dat_y": 190,
+          "rel_x": 98,
+          "rel_y": 188
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 256,
+      "name": "literoll180",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 90,
+        "y": 175,
+        "w": 24,
+        "h": 16
+      },
+      "frames": [
+        {
+          "group_index": 256,
+          "frame_index": 0,
+          "raw_file": "raw/256_literoll180_f00.png",
+          "w": 24,
+          "h": 16,
+          "dat_x": 227,
+          "dat_y": 177,
+          "rel_x": 90,
+          "rel_y": 175
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 257,
+      "name": "literoll181",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 83,
+        "y": 163,
+        "w": 21,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 257,
+          "frame_index": 0,
+          "raw_file": "raw/257_literoll181_f00.png",
+          "w": 21,
+          "h": 14,
+          "dat_x": 220,
+          "dat_y": 165,
+          "rel_x": 83,
+          "rel_y": 163
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 258,
+      "name": "literoll182",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 77,
+        "y": 151,
+        "w": 18,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 258,
+          "frame_index": 0,
+          "raw_file": "raw/258_literoll182_f00.png",
+          "w": 18,
+          "h": 13,
+          "dat_x": 214,
+          "dat_y": 153,
+          "rel_x": 77,
+          "rel_y": 151
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 259,
+      "name": "literoll183",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 73,
+        "y": 139,
+        "w": 15,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 259,
+          "frame_index": 0,
+          "raw_file": "raw/259_literoll183_f00.png",
+          "w": 15,
+          "h": 10,
+          "dat_x": 210,
+          "dat_y": 141,
+          "rel_x": 73,
+          "rel_y": 139
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 260,
+      "name": "literoll184",
+      "type": "TLight",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 70,
+        "y": 127,
+        "w": 15,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 260,
+          "frame_index": 0,
+          "raw_file": "raw/260_literoll184_f00.png",
+          "w": 15,
+          "h": 9,
+          "dat_x": 207,
+          "dat_y": 129,
+          "rel_x": 70,
+          "rel_y": 127
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 355,
+      "name": "a_flip1",
+      "type": "TFlipperL",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 124,
+        "y": 356,
+        "w": 50,
+        "h": 56
+      },
+      "frames": [
+        {
+          "group_index": 355,
+          "frame_index": 0,
+          "raw_file": "raw/355_a_flip1_f00.png",
+          "w": 43,
+          "h": 36,
+          "dat_x": 261,
+          "dat_y": 378,
+          "rel_x": 124,
+          "rel_y": 376
+        },
+        {
+          "group_index": 356,
+          "frame_index": 1,
+          "raw_file": "raw/356_a_flip1_f01.png",
+          "w": 46,
+          "h": 30,
+          "dat_x": 261,
+          "dat_y": 378,
+          "rel_x": 124,
+          "rel_y": 376
+        },
+        {
+          "group_index": 357,
+          "frame_index": 2,
+          "raw_file": "raw/357_a_flip1_f02.png",
+          "w": 49,
+          "h": 23,
+          "dat_x": 261,
+          "dat_y": 378,
+          "rel_x": 124,
+          "rel_y": 376
+        },
+        {
+          "group_index": 358,
+          "frame_index": 3,
+          "raw_file": "raw/358_a_flip1_f03.png",
+          "w": 50,
+          "h": 16,
+          "dat_x": 261,
+          "dat_y": 378,
+          "rel_x": 124,
+          "rel_y": 376
+        },
+        {
+          "group_index": 359,
+          "frame_index": 4,
+          "raw_file": "raw/359_a_flip1_f04.png",
+          "w": 50,
+          "h": 16,
+          "dat_x": 261,
+          "dat_y": 377,
+          "rel_x": 124,
+          "rel_y": 375
+        },
+        {
+          "group_index": 360,
+          "frame_index": 5,
+          "raw_file": "raw/360_a_flip1_f05.png",
+          "w": 49,
+          "h": 23,
+          "dat_x": 261,
+          "dat_y": 370,
+          "rel_x": 124,
+          "rel_y": 368
+        },
+        {
+          "group_index": 361,
+          "frame_index": 6,
+          "raw_file": "raw/361_a_flip1_f06.png",
+          "w": 47,
+          "h": 29,
+          "dat_x": 261,
+          "dat_y": 364,
+          "rel_x": 124,
+          "rel_y": 362
+        },
+        {
+          "group_index": 362,
+          "frame_index": 7,
+          "raw_file": "raw/362_a_flip1_f07.png",
+          "w": 43,
+          "h": 35,
+          "dat_x": 261,
+          "dat_y": 358,
+          "rel_x": 124,
+          "rel_y": 356
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/355_a_flip1_TFlipperL/f00.png",
+          "ox": 0,
+          "oy": 20
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/355_a_flip1_TFlipperL/f01.png",
+          "ox": 0,
+          "oy": 20
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/355_a_flip1_TFlipperL/f02.png",
+          "ox": 0,
+          "oy": 20
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/355_a_flip1_TFlipperL/f03.png",
+          "ox": 0,
+          "oy": 20
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/355_a_flip1_TFlipperL/f04.png",
+          "ox": 0,
+          "oy": 19
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/355_a_flip1_TFlipperL/f05.png",
+          "ox": 0,
+          "oy": 12
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/355_a_flip1_TFlipperL/f06.png",
+          "ox": 0,
+          "oy": 6
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/355_a_flip1_TFlipperL/f07.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 363,
+      "name": "a_flip2",
+      "type": "TFlipperR",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 191,
+        "y": 356,
+        "w": 50,
+        "h": 56
+      },
+      "frames": [
+        {
+          "group_index": 363,
+          "frame_index": 0,
+          "raw_file": "raw/363_a_flip2_f00.png",
+          "w": 43,
+          "h": 36,
+          "dat_x": 335,
+          "dat_y": 378,
+          "rel_x": 198,
+          "rel_y": 376
+        },
+        {
+          "group_index": 364,
+          "frame_index": 1,
+          "raw_file": "raw/364_a_flip2_f01.png",
+          "w": 46,
+          "h": 30,
+          "dat_x": 332,
+          "dat_y": 378,
+          "rel_x": 195,
+          "rel_y": 376
+        },
+        {
+          "group_index": 365,
+          "frame_index": 2,
+          "raw_file": "raw/365_a_flip2_f02.png",
+          "w": 49,
+          "h": 23,
+          "dat_x": 329,
+          "dat_y": 378,
+          "rel_x": 192,
+          "rel_y": 376
+        },
+        {
+          "group_index": 366,
+          "frame_index": 3,
+          "raw_file": "raw/366_a_flip2_f03.png",
+          "w": 50,
+          "h": 16,
+          "dat_x": 328,
+          "dat_y": 378,
+          "rel_x": 191,
+          "rel_y": 376
+        },
+        {
+          "group_index": 367,
+          "frame_index": 4,
+          "raw_file": "raw/367_a_flip2_f04.png",
+          "w": 50,
+          "h": 16,
+          "dat_x": 328,
+          "dat_y": 377,
+          "rel_x": 191,
+          "rel_y": 375
+        },
+        {
+          "group_index": 368,
+          "frame_index": 5,
+          "raw_file": "raw/368_a_flip2_f05.png",
+          "w": 49,
+          "h": 23,
+          "dat_x": 329,
+          "dat_y": 370,
+          "rel_x": 192,
+          "rel_y": 368
+        },
+        {
+          "group_index": 369,
+          "frame_index": 6,
+          "raw_file": "raw/369_a_flip2_f06.png",
+          "w": 47,
+          "h": 29,
+          "dat_x": 331,
+          "dat_y": 364,
+          "rel_x": 194,
+          "rel_y": 362
+        },
+        {
+          "group_index": 370,
+          "frame_index": 7,
+          "raw_file": "raw/370_a_flip2_f07.png",
+          "w": 43,
+          "h": 35,
+          "dat_x": 335,
+          "dat_y": 358,
+          "rel_x": 198,
+          "rel_y": 356
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/363_a_flip2_TFlipperR/f00.png",
+          "ox": 7,
+          "oy": 20
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/363_a_flip2_TFlipperR/f01.png",
+          "ox": 4,
+          "oy": 20
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/363_a_flip2_TFlipperR/f02.png",
+          "ox": 1,
+          "oy": 20
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/363_a_flip2_TFlipperR/f03.png",
+          "ox": 0,
+          "oy": 20
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/363_a_flip2_TFlipperR/f04.png",
+          "ox": 0,
+          "oy": 19
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/363_a_flip2_TFlipperR/f05.png",
+          "ox": 1,
+          "oy": 12
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/363_a_flip2_TFlipperR/f06.png",
+          "ox": 3,
+          "oy": 6
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/363_a_flip2_TFlipperR/f07.png",
+          "ox": 7,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 372,
+      "name": "a_bump1",
+      "type": "TBumper",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 170,
+        "y": 110,
+        "w": 25,
+        "h": 26
+      },
+      "frames": [
+        {
+          "group_index": 372,
+          "frame_index": 0,
+          "raw_file": "raw/372_a_bump1_f00.png",
+          "w": 25,
+          "h": 26,
+          "dat_x": 307,
+          "dat_y": 112,
+          "rel_x": 170,
+          "rel_y": 110
+        },
+        {
+          "group_index": 373,
+          "frame_index": 1,
+          "raw_file": "raw/373_a_bump1_f01.png",
+          "w": 25,
+          "h": 24,
+          "dat_x": 307,
+          "dat_y": 113,
+          "rel_x": 170,
+          "rel_y": 111
+        },
+        {
+          "group_index": 374,
+          "frame_index": 2,
+          "raw_file": "raw/374_a_bump1_f02.png",
+          "w": 25,
+          "h": 26,
+          "dat_x": 307,
+          "dat_y": 112,
+          "rel_x": 170,
+          "rel_y": 110
+        },
+        {
+          "group_index": 375,
+          "frame_index": 3,
+          "raw_file": "raw/375_a_bump1_f03.png",
+          "w": 25,
+          "h": 24,
+          "dat_x": 307,
+          "dat_y": 113,
+          "rel_x": 170,
+          "rel_y": 111
+        },
+        {
+          "group_index": 376,
+          "frame_index": 4,
+          "raw_file": "raw/376_a_bump1_f04.png",
+          "w": 25,
+          "h": 26,
+          "dat_x": 307,
+          "dat_y": 112,
+          "rel_x": 170,
+          "rel_y": 110
+        },
+        {
+          "group_index": 377,
+          "frame_index": 5,
+          "raw_file": "raw/377_a_bump1_f05.png",
+          "w": 25,
+          "h": 24,
+          "dat_x": 307,
+          "dat_y": 113,
+          "rel_x": 170,
+          "rel_y": 111
+        },
+        {
+          "group_index": 378,
+          "frame_index": 6,
+          "raw_file": "raw/378_a_bump1_f06.png",
+          "w": 25,
+          "h": 26,
+          "dat_x": 307,
+          "dat_y": 112,
+          "rel_x": 170,
+          "rel_y": 110
+        },
+        {
+          "group_index": 379,
+          "frame_index": 7,
+          "raw_file": "raw/379_a_bump1_f07.png",
+          "w": 25,
+          "h": 24,
+          "dat_x": 307,
+          "dat_y": 113,
+          "rel_x": 170,
+          "rel_y": 111
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/372_a_bump1_TBumper/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/372_a_bump1_TBumper/f01.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/372_a_bump1_TBumper/f02.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/372_a_bump1_TBumper/f03.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/372_a_bump1_TBumper/f04.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/372_a_bump1_TBumper/f05.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/372_a_bump1_TBumper/f06.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/372_a_bump1_TBumper/f07.png",
+          "ox": 0,
+          "oy": 1
+        }
+      ]
+    },
+    {
+      "group_index": 380,
+      "name": "a_bump2",
+      "type": "TBumper",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 191,
+        "y": 77,
+        "w": 24,
+        "h": 24
+      },
+      "frames": [
+        {
+          "group_index": 380,
+          "frame_index": 0,
+          "raw_file": "raw/380_a_bump2_f00.png",
+          "w": 24,
+          "h": 24,
+          "dat_x": 328,
+          "dat_y": 79,
+          "rel_x": 191,
+          "rel_y": 77
+        },
+        {
+          "group_index": 381,
+          "frame_index": 1,
+          "raw_file": "raw/381_a_bump2_f01.png",
+          "w": 24,
+          "h": 22,
+          "dat_x": 328,
+          "dat_y": 80,
+          "rel_x": 191,
+          "rel_y": 78
+        },
+        {
+          "group_index": 382,
+          "frame_index": 2,
+          "raw_file": "raw/382_a_bump2_f02.png",
+          "w": 24,
+          "h": 24,
+          "dat_x": 328,
+          "dat_y": 79,
+          "rel_x": 191,
+          "rel_y": 77
+        },
+        {
+          "group_index": 383,
+          "frame_index": 3,
+          "raw_file": "raw/383_a_bump2_f03.png",
+          "w": 24,
+          "h": 22,
+          "dat_x": 328,
+          "dat_y": 80,
+          "rel_x": 191,
+          "rel_y": 78
+        },
+        {
+          "group_index": 384,
+          "frame_index": 4,
+          "raw_file": "raw/384_a_bump2_f04.png",
+          "w": 24,
+          "h": 24,
+          "dat_x": 328,
+          "dat_y": 79,
+          "rel_x": 191,
+          "rel_y": 77
+        },
+        {
+          "group_index": 385,
+          "frame_index": 5,
+          "raw_file": "raw/385_a_bump2_f05.png",
+          "w": 24,
+          "h": 22,
+          "dat_x": 328,
+          "dat_y": 80,
+          "rel_x": 191,
+          "rel_y": 78
+        },
+        {
+          "group_index": 386,
+          "frame_index": 6,
+          "raw_file": "raw/386_a_bump2_f06.png",
+          "w": 24,
+          "h": 24,
+          "dat_x": 328,
+          "dat_y": 79,
+          "rel_x": 191,
+          "rel_y": 77
+        },
+        {
+          "group_index": 387,
+          "frame_index": 7,
+          "raw_file": "raw/387_a_bump2_f07.png",
+          "w": 24,
+          "h": 22,
+          "dat_x": 328,
+          "dat_y": 80,
+          "rel_x": 191,
+          "rel_y": 78
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/380_a_bump2_TBumper/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/380_a_bump2_TBumper/f01.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/380_a_bump2_TBumper/f02.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/380_a_bump2_TBumper/f03.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/380_a_bump2_TBumper/f04.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/380_a_bump2_TBumper/f05.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/380_a_bump2_TBumper/f06.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/380_a_bump2_TBumper/f07.png",
+          "ox": 0,
+          "oy": 1
+        }
+      ]
+    },
+    {
+      "group_index": 388,
+      "name": "a_bump3",
+      "type": "TBumper",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 151,
+        "y": 84,
+        "w": 24,
+        "h": 25
+      },
+      "frames": [
+        {
+          "group_index": 388,
+          "frame_index": 0,
+          "raw_file": "raw/388_a_bump3_f00.png",
+          "w": 24,
+          "h": 25,
+          "dat_x": 288,
+          "dat_y": 86,
+          "rel_x": 151,
+          "rel_y": 84
+        },
+        {
+          "group_index": 389,
+          "frame_index": 1,
+          "raw_file": "raw/389_a_bump3_f01.png",
+          "w": 24,
+          "h": 23,
+          "dat_x": 288,
+          "dat_y": 87,
+          "rel_x": 151,
+          "rel_y": 85
+        },
+        {
+          "group_index": 390,
+          "frame_index": 2,
+          "raw_file": "raw/390_a_bump3_f02.png",
+          "w": 24,
+          "h": 25,
+          "dat_x": 288,
+          "dat_y": 86,
+          "rel_x": 151,
+          "rel_y": 84
+        },
+        {
+          "group_index": 391,
+          "frame_index": 3,
+          "raw_file": "raw/391_a_bump3_f03.png",
+          "w": 24,
+          "h": 23,
+          "dat_x": 288,
+          "dat_y": 87,
+          "rel_x": 151,
+          "rel_y": 85
+        },
+        {
+          "group_index": 392,
+          "frame_index": 4,
+          "raw_file": "raw/392_a_bump3_f04.png",
+          "w": 24,
+          "h": 25,
+          "dat_x": 288,
+          "dat_y": 86,
+          "rel_x": 151,
+          "rel_y": 84
+        },
+        {
+          "group_index": 393,
+          "frame_index": 5,
+          "raw_file": "raw/393_a_bump3_f05.png",
+          "w": 24,
+          "h": 23,
+          "dat_x": 288,
+          "dat_y": 87,
+          "rel_x": 151,
+          "rel_y": 85
+        },
+        {
+          "group_index": 394,
+          "frame_index": 6,
+          "raw_file": "raw/394_a_bump3_f06.png",
+          "w": 24,
+          "h": 25,
+          "dat_x": 288,
+          "dat_y": 86,
+          "rel_x": 151,
+          "rel_y": 84
+        },
+        {
+          "group_index": 395,
+          "frame_index": 7,
+          "raw_file": "raw/395_a_bump3_f07.png",
+          "w": 24,
+          "h": 23,
+          "dat_x": 288,
+          "dat_y": 87,
+          "rel_x": 151,
+          "rel_y": 85
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/388_a_bump3_TBumper/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/388_a_bump3_TBumper/f01.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/388_a_bump3_TBumper/f02.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/388_a_bump3_TBumper/f03.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/388_a_bump3_TBumper/f04.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/388_a_bump3_TBumper/f05.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/388_a_bump3_TBumper/f06.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/388_a_bump3_TBumper/f07.png",
+          "ox": 0,
+          "oy": 1
+        }
+      ]
+    },
+    {
+      "group_index": 396,
+      "name": "a_bump4",
+      "type": "TBumper",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 90,
+        "y": 31,
+        "w": 23,
+        "h": 24
+      },
+      "frames": [
+        {
+          "group_index": 396,
+          "frame_index": 0,
+          "raw_file": "raw/396_a_bump4_f00.png",
+          "w": 23,
+          "h": 24,
+          "dat_x": 227,
+          "dat_y": 33,
+          "rel_x": 90,
+          "rel_y": 31
+        },
+        {
+          "group_index": 397,
+          "frame_index": 1,
+          "raw_file": "raw/397_a_bump4_f01.png",
+          "w": 22,
+          "h": 21,
+          "dat_x": 228,
+          "dat_y": 35,
+          "rel_x": 91,
+          "rel_y": 33
+        },
+        {
+          "group_index": 398,
+          "frame_index": 2,
+          "raw_file": "raw/398_a_bump4_f02.png",
+          "w": 23,
+          "h": 24,
+          "dat_x": 227,
+          "dat_y": 33,
+          "rel_x": 90,
+          "rel_y": 31
+        },
+        {
+          "group_index": 399,
+          "frame_index": 3,
+          "raw_file": "raw/399_a_bump4_f03.png",
+          "w": 22,
+          "h": 21,
+          "dat_x": 228,
+          "dat_y": 35,
+          "rel_x": 91,
+          "rel_y": 33
+        },
+        {
+          "group_index": 400,
+          "frame_index": 4,
+          "raw_file": "raw/400_a_bump4_f04.png",
+          "w": 23,
+          "h": 24,
+          "dat_x": 227,
+          "dat_y": 33,
+          "rel_x": 90,
+          "rel_y": 31
+        },
+        {
+          "group_index": 401,
+          "frame_index": 5,
+          "raw_file": "raw/401_a_bump4_f05.png",
+          "w": 22,
+          "h": 21,
+          "dat_x": 228,
+          "dat_y": 35,
+          "rel_x": 91,
+          "rel_y": 33
+        },
+        {
+          "group_index": 402,
+          "frame_index": 6,
+          "raw_file": "raw/402_a_bump4_f06.png",
+          "w": 23,
+          "h": 24,
+          "dat_x": 227,
+          "dat_y": 33,
+          "rel_x": 90,
+          "rel_y": 31
+        },
+        {
+          "group_index": 403,
+          "frame_index": 7,
+          "raw_file": "raw/403_a_bump4_f07.png",
+          "w": 22,
+          "h": 21,
+          "dat_x": 228,
+          "dat_y": 35,
+          "rel_x": 91,
+          "rel_y": 33
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/396_a_bump4_TBumper/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/396_a_bump4_TBumper/f01.png",
+          "ox": 1,
+          "oy": 2
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/396_a_bump4_TBumper/f02.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/396_a_bump4_TBumper/f03.png",
+          "ox": 1,
+          "oy": 2
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/396_a_bump4_TBumper/f04.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/396_a_bump4_TBumper/f05.png",
+          "ox": 1,
+          "oy": 2
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/396_a_bump4_TBumper/f06.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/396_a_bump4_TBumper/f07.png",
+          "ox": 1,
+          "oy": 2
+        }
+      ]
+    },
+    {
+      "group_index": 405,
+      "name": "a_bump5",
+      "type": "TBumper",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 75,
+        "y": 214,
+        "w": 20,
+        "h": 20
+      },
+      "frames": [
+        {
+          "group_index": 405,
+          "frame_index": 0,
+          "raw_file": "raw/405_a_bump5_f00.png",
+          "w": 20,
+          "h": 20,
+          "dat_x": 212,
+          "dat_y": 216,
+          "rel_x": 75,
+          "rel_y": 214
+        },
+        {
+          "group_index": 406,
+          "frame_index": 1,
+          "raw_file": "raw/406_a_bump5_f01.png",
+          "w": 20,
+          "h": 19,
+          "dat_x": 212,
+          "dat_y": 217,
+          "rel_x": 75,
+          "rel_y": 215
+        },
+        {
+          "group_index": 407,
+          "frame_index": 2,
+          "raw_file": "raw/407_a_bump5_f02.png",
+          "w": 20,
+          "h": 20,
+          "dat_x": 212,
+          "dat_y": 216,
+          "rel_x": 75,
+          "rel_y": 214
+        },
+        {
+          "group_index": 408,
+          "frame_index": 3,
+          "raw_file": "raw/408_a_bump5_f03.png",
+          "w": 20,
+          "h": 19,
+          "dat_x": 212,
+          "dat_y": 217,
+          "rel_x": 75,
+          "rel_y": 215
+        },
+        {
+          "group_index": 409,
+          "frame_index": 4,
+          "raw_file": "raw/409_a_bump5_f04.png",
+          "w": 20,
+          "h": 20,
+          "dat_x": 212,
+          "dat_y": 216,
+          "rel_x": 75,
+          "rel_y": 214
+        },
+        {
+          "group_index": 410,
+          "frame_index": 5,
+          "raw_file": "raw/410_a_bump5_f05.png",
+          "w": 20,
+          "h": 19,
+          "dat_x": 212,
+          "dat_y": 217,
+          "rel_x": 75,
+          "rel_y": 215
+        },
+        {
+          "group_index": 411,
+          "frame_index": 6,
+          "raw_file": "raw/411_a_bump5_f06.png",
+          "w": 20,
+          "h": 20,
+          "dat_x": 212,
+          "dat_y": 216,
+          "rel_x": 75,
+          "rel_y": 214
+        },
+        {
+          "group_index": 412,
+          "frame_index": 7,
+          "raw_file": "raw/412_a_bump5_f07.png",
+          "w": 20,
+          "h": 19,
+          "dat_x": 212,
+          "dat_y": 217,
+          "rel_x": 75,
+          "rel_y": 215
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/405_a_bump5_TBumper/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/405_a_bump5_TBumper/f01.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/405_a_bump5_TBumper/f02.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/405_a_bump5_TBumper/f03.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/405_a_bump5_TBumper/f04.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/405_a_bump5_TBumper/f05.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/405_a_bump5_TBumper/f06.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/405_a_bump5_TBumper/f07.png",
+          "ox": 0,
+          "oy": 1
+        }
+      ]
+    },
+    {
+      "group_index": 413,
+      "name": "a_bump6",
+      "type": "TBumper",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 41,
+        "y": 206,
+        "w": 21,
+        "h": 20
+      },
+      "frames": [
+        {
+          "group_index": 413,
+          "frame_index": 0,
+          "raw_file": "raw/413_a_bump6_f00.png",
+          "w": 21,
+          "h": 20,
+          "dat_x": 178,
+          "dat_y": 208,
+          "rel_x": 41,
+          "rel_y": 206
+        },
+        {
+          "group_index": 414,
+          "frame_index": 1,
+          "raw_file": "raw/414_a_bump6_f01.png",
+          "w": 20,
+          "h": 18,
+          "dat_x": 179,
+          "dat_y": 209,
+          "rel_x": 42,
+          "rel_y": 207
+        },
+        {
+          "group_index": 415,
+          "frame_index": 2,
+          "raw_file": "raw/415_a_bump6_f02.png",
+          "w": 21,
+          "h": 20,
+          "dat_x": 178,
+          "dat_y": 208,
+          "rel_x": 41,
+          "rel_y": 206
+        },
+        {
+          "group_index": 416,
+          "frame_index": 3,
+          "raw_file": "raw/416_a_bump6_f03.png",
+          "w": 20,
+          "h": 18,
+          "dat_x": 179,
+          "dat_y": 209,
+          "rel_x": 42,
+          "rel_y": 207
+        },
+        {
+          "group_index": 417,
+          "frame_index": 4,
+          "raw_file": "raw/417_a_bump6_f04.png",
+          "w": 21,
+          "h": 20,
+          "dat_x": 178,
+          "dat_y": 208,
+          "rel_x": 41,
+          "rel_y": 206
+        },
+        {
+          "group_index": 418,
+          "frame_index": 5,
+          "raw_file": "raw/418_a_bump6_f05.png",
+          "w": 20,
+          "h": 18,
+          "dat_x": 179,
+          "dat_y": 209,
+          "rel_x": 42,
+          "rel_y": 207
+        },
+        {
+          "group_index": 419,
+          "frame_index": 6,
+          "raw_file": "raw/419_a_bump6_f06.png",
+          "w": 21,
+          "h": 20,
+          "dat_x": 178,
+          "dat_y": 208,
+          "rel_x": 41,
+          "rel_y": 206
+        },
+        {
+          "group_index": 420,
+          "frame_index": 7,
+          "raw_file": "raw/420_a_bump6_f07.png",
+          "w": 20,
+          "h": 18,
+          "dat_x": 179,
+          "dat_y": 209,
+          "rel_x": 42,
+          "rel_y": 207
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/413_a_bump6_TBumper/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/413_a_bump6_TBumper/f01.png",
+          "ox": 1,
+          "oy": 1
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/413_a_bump6_TBumper/f02.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/413_a_bump6_TBumper/f03.png",
+          "ox": 1,
+          "oy": 1
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/413_a_bump6_TBumper/f04.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/413_a_bump6_TBumper/f05.png",
+          "ox": 1,
+          "oy": 1
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/413_a_bump6_TBumper/f06.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/413_a_bump6_TBumper/f07.png",
+          "ox": 1,
+          "oy": 1
+        }
+      ]
+    },
+    {
+      "group_index": 421,
+      "name": "a_bump7",
+      "type": "TBumper",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 51,
+        "y": 229,
+        "w": 21,
+        "h": 21
+      },
+      "frames": [
+        {
+          "group_index": 421,
+          "frame_index": 0,
+          "raw_file": "raw/421_a_bump7_f00.png",
+          "w": 21,
+          "h": 21,
+          "dat_x": 188,
+          "dat_y": 231,
+          "rel_x": 51,
+          "rel_y": 229
+        },
+        {
+          "group_index": 422,
+          "frame_index": 1,
+          "raw_file": "raw/422_a_bump7_f01.png",
+          "w": 20,
+          "h": 19,
+          "dat_x": 188,
+          "dat_y": 232,
+          "rel_x": 51,
+          "rel_y": 230
+        },
+        {
+          "group_index": 423,
+          "frame_index": 2,
+          "raw_file": "raw/423_a_bump7_f02.png",
+          "w": 21,
+          "h": 21,
+          "dat_x": 188,
+          "dat_y": 231,
+          "rel_x": 51,
+          "rel_y": 229
+        },
+        {
+          "group_index": 424,
+          "frame_index": 3,
+          "raw_file": "raw/424_a_bump7_f03.png",
+          "w": 20,
+          "h": 19,
+          "dat_x": 188,
+          "dat_y": 232,
+          "rel_x": 51,
+          "rel_y": 230
+        },
+        {
+          "group_index": 425,
+          "frame_index": 4,
+          "raw_file": "raw/425_a_bump7_f04.png",
+          "w": 21,
+          "h": 21,
+          "dat_x": 188,
+          "dat_y": 231,
+          "rel_x": 51,
+          "rel_y": 229
+        },
+        {
+          "group_index": 426,
+          "frame_index": 5,
+          "raw_file": "raw/426_a_bump7_f05.png",
+          "w": 20,
+          "h": 19,
+          "dat_x": 188,
+          "dat_y": 232,
+          "rel_x": 51,
+          "rel_y": 230
+        },
+        {
+          "group_index": 427,
+          "frame_index": 6,
+          "raw_file": "raw/427_a_bump7_f06.png",
+          "w": 21,
+          "h": 21,
+          "dat_x": 188,
+          "dat_y": 231,
+          "rel_x": 51,
+          "rel_y": 229
+        },
+        {
+          "group_index": 428,
+          "frame_index": 7,
+          "raw_file": "raw/428_a_bump7_f07.png",
+          "w": 20,
+          "h": 19,
+          "dat_x": 188,
+          "dat_y": 232,
+          "rel_x": 51,
+          "rel_y": 230
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/421_a_bump7_TBumper/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/421_a_bump7_TBumper/f01.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/421_a_bump7_TBumper/f02.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/421_a_bump7_TBumper/f03.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/421_a_bump7_TBumper/f04.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/421_a_bump7_TBumper/f05.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/421_a_bump7_TBumper/f06.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/421_a_bump7_TBumper/f07.png",
+          "ox": 0,
+          "oy": 1
+        }
+      ]
+    },
+    {
+      "group_index": 432,
+      "name": "a_targ1",
+      "type": "TPopupTarget",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 248,
+        "y": 180,
+        "w": 7,
+        "h": 15
+      },
+      "frames": [
+        {
+          "group_index": 432,
+          "frame_index": 0,
+          "raw_file": "raw/432_a_targ1_f00.png",
+          "w": 7,
+          "h": 15,
+          "dat_x": 385,
+          "dat_y": 182,
+          "rel_x": 248,
+          "rel_y": 180
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 433,
+      "name": "a_targ2",
+      "type": "TPopupTarget",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 249,
+        "y": 191,
+        "w": 7,
+        "h": 14
+      },
+      "frames": [
+        {
+          "group_index": 433,
+          "frame_index": 0,
+          "raw_file": "raw/433_a_targ2_f00.png",
+          "w": 7,
+          "h": 14,
+          "dat_x": 386,
+          "dat_y": 193,
+          "rel_x": 249,
+          "rel_y": 191
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 434,
+      "name": "a_targ3",
+      "type": "TPopupTarget",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 250,
+        "y": 201,
+        "w": 7,
+        "h": 15
+      },
+      "frames": [
+        {
+          "group_index": 434,
+          "frame_index": 0,
+          "raw_file": "raw/434_a_targ3_f00.png",
+          "w": 7,
+          "h": 15,
+          "dat_x": 387,
+          "dat_y": 203,
+          "rel_x": 250,
+          "rel_y": 201
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 435,
+      "name": "a_targ4",
+      "type": "TPopupTarget",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 160,
+        "y": 132,
+        "w": 13,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 435,
+          "frame_index": 0,
+          "raw_file": "raw/435_a_targ4_f00.png",
+          "w": 13,
+          "h": 11,
+          "dat_x": 297,
+          "dat_y": 134,
+          "rel_x": 160,
+          "rel_y": 132
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 436,
+      "name": "a_targ5",
+      "type": "TPopupTarget",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 170,
+        "y": 135,
+        "w": 13,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 436,
+          "frame_index": 0,
+          "raw_file": "raw/436_a_targ5_f00.png",
+          "w": 13,
+          "h": 11,
+          "dat_x": 307,
+          "dat_y": 137,
+          "rel_x": 170,
+          "rel_y": 135
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 437,
+      "name": "a_targ6",
+      "type": "TPopupTarget",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 180,
+        "y": 138,
+        "w": 13,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 437,
+          "frame_index": 0,
+          "raw_file": "raw/437_a_targ6_f00.png",
+          "w": 13,
+          "h": 11,
+          "dat_x": 317,
+          "dat_y": 140,
+          "rel_x": 180,
+          "rel_y": 138
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 438,
+      "name": "a_targ7",
+      "type": "TPopupTarget",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 132,
+        "y": 69,
+        "w": 12,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 438,
+          "frame_index": 0,
+          "raw_file": "raw/438_a_targ7_f00.png",
+          "w": 12,
+          "h": 13,
+          "dat_x": 269,
+          "dat_y": 71,
+          "rel_x": 132,
+          "rel_y": 69
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 439,
+      "name": "a_targ8",
+      "type": "TPopupTarget",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 140,
+        "y": 65,
+        "w": 12,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 439,
+          "frame_index": 0,
+          "raw_file": "raw/439_a_targ8_f00.png",
+          "w": 12,
+          "h": 13,
+          "dat_x": 277,
+          "dat_y": 67,
+          "rel_x": 140,
+          "rel_y": 65
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 440,
+      "name": "a_targ9",
+      "type": "TPopupTarget",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 149,
+        "y": 61,
+        "w": 12,
+        "h": 13
+      },
+      "frames": [
+        {
+          "group_index": 440,
+          "frame_index": 0,
+          "raw_file": "raw/440_a_targ9_f00.png",
+          "w": 12,
+          "h": 13,
+          "dat_x": 286,
+          "dat_y": 63,
+          "rel_x": 149,
+          "rel_y": 61
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 442,
+      "name": "a_targ10",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 77,
+        "y": 38,
+        "w": 5,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 442,
+          "frame_index": 0,
+          "raw_file": "raw/442_a_targ10_f00.png",
+          "w": 4,
+          "h": 11,
+          "dat_x": 215,
+          "dat_y": 40,
+          "rel_x": 78,
+          "rel_y": 38
+        },
+        {
+          "group_index": 443,
+          "frame_index": 1,
+          "raw_file": "raw/443_a_targ10_f01.png",
+          "w": 5,
+          "h": 11,
+          "dat_x": 214,
+          "dat_y": 40,
+          "rel_x": 77,
+          "rel_y": 38
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/442_a_targ10_TSoloTarget/f00.png",
+          "ox": 1,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/442_a_targ10_TSoloTarget/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 444,
+      "name": "a_targ11",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 103,
+        "y": 19,
+        "w": 9,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 444,
+          "frame_index": 0,
+          "raw_file": "raw/444_a_targ11_f00.png",
+          "w": 9,
+          "h": 10,
+          "dat_x": 240,
+          "dat_y": 22,
+          "rel_x": 103,
+          "rel_y": 20
+        },
+        {
+          "group_index": 445,
+          "frame_index": 1,
+          "raw_file": "raw/445_a_targ11_f01.png",
+          "w": 9,
+          "h": 11,
+          "dat_x": 240,
+          "dat_y": 21,
+          "rel_x": 103,
+          "rel_y": 19
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/444_a_targ11_TSoloTarget/f00.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/444_a_targ11_TSoloTarget/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 446,
+      "name": "a_targ12",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 124,
+        "y": 26,
+        "w": 7,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 446,
+          "frame_index": 0,
+          "raw_file": "raw/446_a_targ12_f00.png",
+          "w": 6,
+          "h": 11,
+          "dat_x": 261,
+          "dat_y": 28,
+          "rel_x": 124,
+          "rel_y": 26
+        },
+        {
+          "group_index": 447,
+          "frame_index": 1,
+          "raw_file": "raw/447_a_targ12_f01.png",
+          "w": 6,
+          "h": 11,
+          "dat_x": 262,
+          "dat_y": 28,
+          "rel_x": 125,
+          "rel_y": 26
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/446_a_targ12_TSoloTarget/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/446_a_targ12_TSoloTarget/f01.png",
+          "ox": 1,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 448,
+      "name": "a_targ13",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 99,
+        "y": 214,
+        "w": 5,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 448,
+          "frame_index": 0,
+          "raw_file": "raw/448_a_targ13_f00.png",
+          "w": 4,
+          "h": 11,
+          "dat_x": 237,
+          "dat_y": 216,
+          "rel_x": 100,
+          "rel_y": 214
+        },
+        {
+          "group_index": 449,
+          "frame_index": 1,
+          "raw_file": "raw/449_a_targ13_f01.png",
+          "w": 5,
+          "h": 11,
+          "dat_x": 236,
+          "dat_y": 216,
+          "rel_x": 99,
+          "rel_y": 214
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/448_a_targ13_TSoloTarget/f00.png",
+          "ox": 1,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/448_a_targ13_TSoloTarget/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 450,
+      "name": "a_targ14",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 98,
+        "y": 225,
+        "w": 5,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 450,
+          "frame_index": 0,
+          "raw_file": "raw/450_a_targ14_f00.png",
+          "w": 4,
+          "h": 11,
+          "dat_x": 236,
+          "dat_y": 227,
+          "rel_x": 99,
+          "rel_y": 225
+        },
+        {
+          "group_index": 451,
+          "frame_index": 1,
+          "raw_file": "raw/451_a_targ14_f01.png",
+          "w": 5,
+          "h": 11,
+          "dat_x": 235,
+          "dat_y": 227,
+          "rel_x": 98,
+          "rel_y": 225
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/450_a_targ14_TSoloTarget/f00.png",
+          "ox": 1,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/450_a_targ14_TSoloTarget/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 452,
+      "name": "a_targ15",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 97,
+        "y": 236,
+        "w": 5,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 452,
+          "frame_index": 0,
+          "raw_file": "raw/452_a_targ15_f00.png",
+          "w": 4,
+          "h": 11,
+          "dat_x": 235,
+          "dat_y": 238,
+          "rel_x": 98,
+          "rel_y": 236
+        },
+        {
+          "group_index": 453,
+          "frame_index": 1,
+          "raw_file": "raw/453_a_targ15_f01.png",
+          "w": 5,
+          "h": 10,
+          "dat_x": 234,
+          "dat_y": 238,
+          "rel_x": 97,
+          "rel_y": 236
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/452_a_targ15_TSoloTarget/f00.png",
+          "ox": 1,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/452_a_targ15_TSoloTarget/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 454,
+      "name": "a_targ16",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 90,
+        "y": 98,
+        "w": 5,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 454,
+          "frame_index": 0,
+          "raw_file": "raw/454_a_targ16_f00.png",
+          "w": 4,
+          "h": 11,
+          "dat_x": 228,
+          "dat_y": 100,
+          "rel_x": 91,
+          "rel_y": 98
+        },
+        {
+          "group_index": 455,
+          "frame_index": 1,
+          "raw_file": "raw/455_a_targ16_f01.png",
+          "w": 5,
+          "h": 11,
+          "dat_x": 227,
+          "dat_y": 100,
+          "rel_x": 90,
+          "rel_y": 98
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/454_a_targ16_TSoloTarget/f00.png",
+          "ox": 1,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/454_a_targ16_TSoloTarget/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 456,
+      "name": "a_targ17",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 90,
+        "y": 108,
+        "w": 4,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 456,
+          "frame_index": 0,
+          "raw_file": "raw/456_a_targ17_f00.png",
+          "w": 3,
+          "h": 11,
+          "dat_x": 228,
+          "dat_y": 110,
+          "rel_x": 91,
+          "rel_y": 108
+        },
+        {
+          "group_index": 457,
+          "frame_index": 1,
+          "raw_file": "raw/457_a_targ17_f01.png",
+          "w": 4,
+          "h": 11,
+          "dat_x": 227,
+          "dat_y": 110,
+          "rel_x": 90,
+          "rel_y": 108
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/456_a_targ17_TSoloTarget/f00.png",
+          "ox": 1,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/456_a_targ17_TSoloTarget/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 458,
+      "name": "a_targ18",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 92,
+        "y": 117,
+        "w": 5,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 458,
+          "frame_index": 0,
+          "raw_file": "raw/458_a_targ18_f00.png",
+          "w": 5,
+          "h": 11,
+          "dat_x": 229,
+          "dat_y": 119,
+          "rel_x": 92,
+          "rel_y": 117
+        },
+        {
+          "group_index": 459,
+          "frame_index": 1,
+          "raw_file": "raw/459_a_targ18_f01.png",
+          "w": 5,
+          "h": 11,
+          "dat_x": 229,
+          "dat_y": 119,
+          "rel_x": 92,
+          "rel_y": 117
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/458_a_targ18_TSoloTarget/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/458_a_targ18_TSoloTarget/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 460,
+      "name": "a_targ19",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 229,
+        "y": 77,
+        "w": 7,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 460,
+          "frame_index": 0,
+          "raw_file": "raw/460_a_targ19_f00.png",
+          "w": 6,
+          "h": 10,
+          "dat_x": 366,
+          "dat_y": 80,
+          "rel_x": 229,
+          "rel_y": 78
+        },
+        {
+          "group_index": 461,
+          "frame_index": 1,
+          "raw_file": "raw/461_a_targ19_f01.png",
+          "w": 6,
+          "h": 11,
+          "dat_x": 367,
+          "dat_y": 79,
+          "rel_x": 230,
+          "rel_y": 77
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/460_a_targ19_TSoloTarget/f00.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/460_a_targ19_TSoloTarget/f01.png",
+          "ox": 1,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 462,
+      "name": "a_targ20",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 235,
+        "y": 85,
+        "w": 6,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 462,
+          "frame_index": 0,
+          "raw_file": "raw/462_a_targ20_f00.png",
+          "w": 5,
+          "h": 11,
+          "dat_x": 372,
+          "dat_y": 87,
+          "rel_x": 235,
+          "rel_y": 85
+        },
+        {
+          "group_index": 463,
+          "frame_index": 1,
+          "raw_file": "raw/463_a_targ20_f01.png",
+          "w": 5,
+          "h": 11,
+          "dat_x": 373,
+          "dat_y": 87,
+          "rel_x": 236,
+          "rel_y": 85
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/462_a_targ20_TSoloTarget/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/462_a_targ20_TSoloTarget/f01.png",
+          "ox": 1,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 464,
+      "name": "a_targ21",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 239,
+        "y": 95,
+        "w": 5,
+        "h": 11
+      },
+      "frames": [
+        {
+          "group_index": 464,
+          "frame_index": 0,
+          "raw_file": "raw/464_a_targ21_f00.png",
+          "w": 4,
+          "h": 11,
+          "dat_x": 376,
+          "dat_y": 97,
+          "rel_x": 239,
+          "rel_y": 95
+        },
+        {
+          "group_index": 465,
+          "frame_index": 1,
+          "raw_file": "raw/465_a_targ21_f01.png",
+          "w": 4,
+          "h": 11,
+          "dat_x": 377,
+          "dat_y": 97,
+          "rel_x": 240,
+          "rel_y": 95
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/464_a_targ21_TSoloTarget/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/464_a_targ21_TSoloTarget/f01.png",
+          "ox": 1,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 466,
+      "name": "a_targ22",
+      "type": "TSoloTarget",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 228,
+        "y": 136,
+        "w": 10,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 466,
+          "frame_index": 0,
+          "raw_file": "raw/466_a_targ22_f00.png",
+          "w": 9,
+          "h": 9,
+          "dat_x": 365,
+          "dat_y": 139,
+          "rel_x": 228,
+          "rel_y": 137
+        },
+        {
+          "group_index": 467,
+          "frame_index": 1,
+          "raw_file": "raw/467_a_targ22_f01.png",
+          "w": 10,
+          "h": 10,
+          "dat_x": 365,
+          "dat_y": 138,
+          "rel_x": 228,
+          "rel_y": 136
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/466_a_targ22_TSoloTarget/f00.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/466_a_targ22_TSoloTarget/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 469,
+      "name": "v_rebo1",
+      "type": "TWall",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 108,
+        "y": 289,
+        "w": 19,
+        "h": 45
+      },
+      "frames": [
+        {
+          "group_index": 469,
+          "frame_index": 0,
+          "raw_file": "raw/469_v_rebo1_f00.png",
+          "w": 19,
+          "h": 45,
+          "dat_x": 245,
+          "dat_y": 291,
+          "rel_x": 108,
+          "rel_y": 289
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 470,
+      "name": "v_rebo2",
+      "type": "TWall",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 238,
+        "y": 289,
+        "w": 19,
+        "h": 45
+      },
+      "frames": [
+        {
+          "group_index": 470,
+          "frame_index": 0,
+          "raw_file": "raw/470_v_rebo2_f00.png",
+          "w": 19,
+          "h": 45,
+          "dat_x": 375,
+          "dat_y": 291,
+          "rel_x": 238,
+          "rel_y": 289
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 471,
+      "name": "v_rebo3",
+      "type": "TWall",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 230,
+        "y": 108,
+        "w": 16,
+        "h": 31
+      },
+      "frames": [
+        {
+          "group_index": 471,
+          "frame_index": 0,
+          "raw_file": "raw/471_v_rebo3_f00.png",
+          "w": 16,
+          "h": 31,
+          "dat_x": 367,
+          "dat_y": 110,
+          "rel_x": 230,
+          "rel_y": 108
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 472,
+      "name": "v_rebo4",
+      "type": "TWall",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 97,
+        "y": 128,
+        "w": 36,
+        "h": 19
+      },
+      "frames": [
+        {
+          "group_index": 472,
+          "frame_index": 0,
+          "raw_file": "raw/472_v_rebo4_f00.png",
+          "w": 36,
+          "h": 19,
+          "dat_x": 234,
+          "dat_y": 130,
+          "rel_x": 97,
+          "rel_y": 128
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 473,
+      "name": "plunger",
+      "type": "TPlunger",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 324,
+        "y": 381,
+        "w": 15,
+        "h": 68
+      },
+      "frames": [
+        {
+          "group_index": 473,
+          "frame_index": 0,
+          "raw_file": "raw/473_plunger_f00.png",
+          "w": 11,
+          "h": 42,
+          "dat_x": 461,
+          "dat_y": 383,
+          "rel_x": 324,
+          "rel_y": 381
+        },
+        {
+          "group_index": 474,
+          "frame_index": 1,
+          "raw_file": "raw/474_plunger_f01.png",
+          "w": 10,
+          "h": 42,
+          "dat_x": 462,
+          "dat_y": 386,
+          "rel_x": 325,
+          "rel_y": 384
+        },
+        {
+          "group_index": 475,
+          "frame_index": 2,
+          "raw_file": "raw/475_plunger_f02.png",
+          "w": 11,
+          "h": 42,
+          "dat_x": 462,
+          "dat_y": 389,
+          "rel_x": 325,
+          "rel_y": 387
+        },
+        {
+          "group_index": 476,
+          "frame_index": 3,
+          "raw_file": "raw/476_plunger_f03.png",
+          "w": 11,
+          "h": 42,
+          "dat_x": 462,
+          "dat_y": 392,
+          "rel_x": 325,
+          "rel_y": 390
+        },
+        {
+          "group_index": 477,
+          "frame_index": 4,
+          "raw_file": "raw/477_plunger_f04.png",
+          "w": 11,
+          "h": 43,
+          "dat_x": 463,
+          "dat_y": 395,
+          "rel_x": 326,
+          "rel_y": 393
+        },
+        {
+          "group_index": 478,
+          "frame_index": 5,
+          "raw_file": "raw/478_plunger_f05.png",
+          "w": 11,
+          "h": 43,
+          "dat_x": 463,
+          "dat_y": 398,
+          "rel_x": 326,
+          "rel_y": 396
+        },
+        {
+          "group_index": 479,
+          "frame_index": 6,
+          "raw_file": "raw/479_plunger_f06.png",
+          "w": 11,
+          "h": 44,
+          "dat_x": 464,
+          "dat_y": 402,
+          "rel_x": 327,
+          "rel_y": 400
+        },
+        {
+          "group_index": 480,
+          "frame_index": 7,
+          "raw_file": "raw/480_plunger_f07.png",
+          "w": 11,
+          "h": 44,
+          "dat_x": 465,
+          "dat_y": 407,
+          "rel_x": 328,
+          "rel_y": 405
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/473_plunger_TPlunger/f00.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/473_plunger_TPlunger/f01.png",
+          "ox": 1,
+          "oy": 3
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/473_plunger_TPlunger/f02.png",
+          "ox": 1,
+          "oy": 6
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/473_plunger_TPlunger/f03.png",
+          "ox": 1,
+          "oy": 9
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/473_plunger_TPlunger/f04.png",
+          "ox": 2,
+          "oy": 12
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/473_plunger_TPlunger/f05.png",
+          "ox": 2,
+          "oy": 15
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/473_plunger_TPlunger/f06.png",
+          "ox": 3,
+          "oy": 19
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/473_plunger_TPlunger/f07.png",
+          "ox": 4,
+          "oy": 24
+        }
+      ]
+    },
+    {
+      "group_index": 481,
+      "name": "a_flag1",
+      "type": "TFlagSpinner",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 65,
+        "y": 102,
+        "w": 21,
+        "h": 15
+      },
+      "frames": [
+        {
+          "group_index": 481,
+          "frame_index": 0,
+          "raw_file": "raw/481_a_flag1_f00.png",
+          "w": 21,
+          "h": 14,
+          "dat_x": 202,
+          "dat_y": 105,
+          "rel_x": 65,
+          "rel_y": 103
+        },
+        {
+          "group_index": 482,
+          "frame_index": 1,
+          "raw_file": "raw/482_a_flag1_f01.png",
+          "w": 21,
+          "h": 10,
+          "dat_x": 202,
+          "dat_y": 109,
+          "rel_x": 65,
+          "rel_y": 107
+        },
+        {
+          "group_index": 483,
+          "frame_index": 2,
+          "raw_file": "raw/483_a_flag1_f02.png",
+          "w": 21,
+          "h": 14,
+          "dat_x": 202,
+          "dat_y": 105,
+          "rel_x": 65,
+          "rel_y": 103
+        },
+        {
+          "group_index": 484,
+          "frame_index": 3,
+          "raw_file": "raw/484_a_flag1_f03.png",
+          "w": 21,
+          "h": 15,
+          "dat_x": 202,
+          "dat_y": 104,
+          "rel_x": 65,
+          "rel_y": 102
+        },
+        {
+          "group_index": 485,
+          "frame_index": 4,
+          "raw_file": "raw/485_a_flag1_f04.png",
+          "w": 21,
+          "h": 14,
+          "dat_x": 202,
+          "dat_y": 105,
+          "rel_x": 65,
+          "rel_y": 103
+        },
+        {
+          "group_index": 486,
+          "frame_index": 5,
+          "raw_file": "raw/486_a_flag1_f05.png",
+          "w": 21,
+          "h": 10,
+          "dat_x": 202,
+          "dat_y": 109,
+          "rel_x": 65,
+          "rel_y": 107
+        },
+        {
+          "group_index": 487,
+          "frame_index": 6,
+          "raw_file": "raw/487_a_flag1_f06.png",
+          "w": 21,
+          "h": 14,
+          "dat_x": 202,
+          "dat_y": 105,
+          "rel_x": 65,
+          "rel_y": 103
+        },
+        {
+          "group_index": 488,
+          "frame_index": 7,
+          "raw_file": "raw/488_a_flag1_f07.png",
+          "w": 21,
+          "h": 15,
+          "dat_x": 202,
+          "dat_y": 104,
+          "rel_x": 65,
+          "rel_y": 102
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/481_a_flag1_TFlagSpinner/f00.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/481_a_flag1_TFlagSpinner/f01.png",
+          "ox": 0,
+          "oy": 5
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/481_a_flag1_TFlagSpinner/f02.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/481_a_flag1_TFlagSpinner/f03.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/481_a_flag1_TFlagSpinner/f04.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/481_a_flag1_TFlagSpinner/f05.png",
+          "ox": 0,
+          "oy": 5
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/481_a_flag1_TFlagSpinner/f06.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/481_a_flag1_TFlagSpinner/f07.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 489,
+      "name": "a_flag2",
+      "type": "TFlagSpinner",
+      "frame_count": 8,
+      "unified_bbox": {
+        "x": 243,
+        "y": 128,
+        "w": 25,
+        "h": 21
+      },
+      "frames": [
+        {
+          "group_index": 489,
+          "frame_index": 0,
+          "raw_file": "raw/489_a_flag2_f00.png",
+          "w": 25,
+          "h": 20,
+          "dat_x": 380,
+          "dat_y": 131,
+          "rel_x": 243,
+          "rel_y": 129
+        },
+        {
+          "group_index": 490,
+          "frame_index": 1,
+          "raw_file": "raw/490_a_flag2_f01.png",
+          "w": 25,
+          "h": 18,
+          "dat_x": 380,
+          "dat_y": 133,
+          "rel_x": 243,
+          "rel_y": 131
+        },
+        {
+          "group_index": 491,
+          "frame_index": 2,
+          "raw_file": "raw/491_a_flag2_f02.png",
+          "w": 25,
+          "h": 20,
+          "dat_x": 380,
+          "dat_y": 131,
+          "rel_x": 243,
+          "rel_y": 129
+        },
+        {
+          "group_index": 492,
+          "frame_index": 3,
+          "raw_file": "raw/492_a_flag2_f03.png",
+          "w": 25,
+          "h": 21,
+          "dat_x": 380,
+          "dat_y": 130,
+          "rel_x": 243,
+          "rel_y": 128
+        },
+        {
+          "group_index": 493,
+          "frame_index": 4,
+          "raw_file": "raw/493_a_flag2_f04.png",
+          "w": 25,
+          "h": 20,
+          "dat_x": 380,
+          "dat_y": 131,
+          "rel_x": 243,
+          "rel_y": 129
+        },
+        {
+          "group_index": 494,
+          "frame_index": 5,
+          "raw_file": "raw/494_a_flag2_f05.png",
+          "w": 25,
+          "h": 18,
+          "dat_x": 380,
+          "dat_y": 133,
+          "rel_x": 243,
+          "rel_y": 131
+        },
+        {
+          "group_index": 495,
+          "frame_index": 6,
+          "raw_file": "raw/495_a_flag2_f06.png",
+          "w": 25,
+          "h": 20,
+          "dat_x": 380,
+          "dat_y": 131,
+          "rel_x": 243,
+          "rel_y": 129
+        },
+        {
+          "group_index": 496,
+          "frame_index": 7,
+          "raw_file": "raw/496_a_flag2_f07.png",
+          "w": 25,
+          "h": 21,
+          "dat_x": 380,
+          "dat_y": 130,
+          "rel_x": 243,
+          "rel_y": 128
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/489_a_flag2_TFlagSpinner/f00.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/489_a_flag2_TFlagSpinner/f01.png",
+          "ox": 0,
+          "oy": 3
+        },
+        {
+          "frame_index": 2,
+          "unified_file": "unified/489_a_flag2_TFlagSpinner/f02.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 3,
+          "unified_file": "unified/489_a_flag2_TFlagSpinner/f03.png",
+          "ox": 0,
+          "oy": 0
+        },
+        {
+          "frame_index": 4,
+          "unified_file": "unified/489_a_flag2_TFlagSpinner/f04.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 5,
+          "unified_file": "unified/489_a_flag2_TFlagSpinner/f05.png",
+          "ox": 0,
+          "oy": 3
+        },
+        {
+          "frame_index": 6,
+          "unified_file": "unified/489_a_flag2_TFlagSpinner/f06.png",
+          "ox": 0,
+          "oy": 1
+        },
+        {
+          "frame_index": 7,
+          "unified_file": "unified/489_a_flag2_TFlagSpinner/f07.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 500,
+      "name": "v_bloc1",
+      "type": "TBlocker",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 178,
+        "y": 405,
+        "w": 9,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 500,
+          "frame_index": 0,
+          "raw_file": "raw/500_v_bloc1_f00.png",
+          "w": 9,
+          "h": 9,
+          "dat_x": 315,
+          "dat_y": 407,
+          "rel_x": 178,
+          "rel_y": 405
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 501,
+      "name": "v_gate1",
+      "type": "TGate",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 33,
+        "y": 335,
+        "w": 22,
+        "h": 19
+      },
+      "frames": [
+        {
+          "group_index": 501,
+          "frame_index": 0,
+          "raw_file": "raw/501_v_gate1_f00.png",
+          "w": 22,
+          "h": 19,
+          "dat_x": 170,
+          "dat_y": 337,
+          "rel_x": 33,
+          "rel_y": 335
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 502,
+      "name": "v_gate2",
+      "type": "TGate",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 287,
+        "y": 354,
+        "w": 23,
+        "h": 19
+      },
+      "frames": [
+        {
+          "group_index": 502,
+          "frame_index": 0,
+          "raw_file": "raw/502_v_gate2_f00.png",
+          "w": 23,
+          "h": 19,
+          "dat_x": 424,
+          "dat_y": 356,
+          "rel_x": 287,
+          "rel_y": 354
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 505,
+      "name": "a_kick1",
+      "type": "TKickback",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 31,
+        "y": 368,
+        "w": 11,
+        "h": 43
+      },
+      "frames": [
+        {
+          "group_index": 505,
+          "frame_index": 0,
+          "raw_file": "raw/505_a_kick1_f00.png",
+          "w": 10,
+          "h": 34,
+          "dat_x": 168,
+          "dat_y": 379,
+          "rel_x": 31,
+          "rel_y": 377
+        },
+        {
+          "group_index": 506,
+          "frame_index": 1,
+          "raw_file": "raw/506_a_kick1_f01.png",
+          "w": 9,
+          "h": 34,
+          "dat_x": 170,
+          "dat_y": 370,
+          "rel_x": 33,
+          "rel_y": 368
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/505_a_kick1_TKickback/f00.png",
+          "ox": 0,
+          "oy": 9
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/505_a_kick1_TKickback/f01.png",
+          "ox": 2,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 507,
+      "name": "a_kick2",
+      "type": "TKickback",
+      "frame_count": 2,
+      "unified_bbox": {
+        "x": 297,
+        "y": 368,
+        "w": 9,
+        "h": 43
+      },
+      "frames": [
+        {
+          "group_index": 507,
+          "frame_index": 0,
+          "raw_file": "raw/507_a_kick2_f00.png",
+          "w": 8,
+          "h": 34,
+          "dat_x": 435,
+          "dat_y": 379,
+          "rel_x": 298,
+          "rel_y": 377
+        },
+        {
+          "group_index": 508,
+          "frame_index": 1,
+          "raw_file": "raw/508_a_kick2_f01.png",
+          "w": 8,
+          "h": 34,
+          "dat_x": 434,
+          "dat_y": 370,
+          "rel_x": 297,
+          "rel_y": 368
+        }
+      ],
+      "unified_frames": [
+        {
+          "frame_index": 0,
+          "unified_file": "unified/507_a_kick2_TKickback/f00.png",
+          "ox": 1,
+          "oy": 9
+        },
+        {
+          "frame_index": 1,
+          "unified_file": "unified/507_a_kick2_TKickback/f01.png",
+          "ox": 0,
+          "oy": 0
+        }
+      ]
+    },
+    {
+      "group_index": 520,
+      "name": "a_roll1",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 162,
+        "y": 58,
+        "w": 6,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 520,
+          "frame_index": 0,
+          "raw_file": "raw/520_a_roll1_f00.png",
+          "w": 6,
+          "h": 9,
+          "dat_x": 299,
+          "dat_y": 60,
+          "rel_x": 162,
+          "rel_y": 58
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 521,
+      "name": "a_roll2",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 180,
+        "y": 58,
+        "w": 5,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 521,
+          "frame_index": 0,
+          "raw_file": "raw/521_a_roll2_f00.png",
+          "w": 5,
+          "h": 9,
+          "dat_x": 317,
+          "dat_y": 60,
+          "rel_x": 180,
+          "rel_y": 58
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 522,
+      "name": "a_roll3",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 197,
+        "y": 58,
+        "w": 6,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 522,
+          "frame_index": 0,
+          "raw_file": "raw/522_a_roll3_f00.png",
+          "w": 6,
+          "h": 9,
+          "dat_x": 334,
+          "dat_y": 60,
+          "rel_x": 197,
+          "rel_y": 58
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 523,
+      "name": "a_roll4",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 47,
+        "y": 295,
+        "w": 9,
+        "h": 16
+      },
+      "frames": [
+        {
+          "group_index": 523,
+          "frame_index": 0,
+          "raw_file": "raw/523_a_roll4_f00.png",
+          "w": 9,
+          "h": 16,
+          "dat_x": 184,
+          "dat_y": 297,
+          "rel_x": 47,
+          "rel_y": 295
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 524,
+      "name": "a_roll5",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 69,
+        "y": 295,
+        "w": 8,
+        "h": 16
+      },
+      "frames": [
+        {
+          "group_index": 524,
+          "frame_index": 0,
+          "raw_file": "raw/524_a_roll5_f00.png",
+          "w": 8,
+          "h": 16,
+          "dat_x": 206,
+          "dat_y": 297,
+          "rel_x": 69,
+          "rel_y": 295
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 525,
+      "name": "a_roll6",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 90,
+        "y": 295,
+        "w": 8,
+        "h": 16
+      },
+      "frames": [
+        {
+          "group_index": 525,
+          "frame_index": 0,
+          "raw_file": "raw/525_a_roll6_f00.png",
+          "w": 8,
+          "h": 16,
+          "dat_x": 227,
+          "dat_y": 297,
+          "rel_x": 90,
+          "rel_y": 295
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 526,
+      "name": "a_roll7",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 267,
+        "y": 295,
+        "w": 8,
+        "h": 16
+      },
+      "frames": [
+        {
+          "group_index": 526,
+          "frame_index": 0,
+          "raw_file": "raw/526_a_roll7_f00.png",
+          "w": 8,
+          "h": 16,
+          "dat_x": 404,
+          "dat_y": 297,
+          "rel_x": 267,
+          "rel_y": 295
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 527,
+      "name": "a_roll8",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 288,
+        "y": 295,
+        "w": 8,
+        "h": 16
+      },
+      "frames": [
+        {
+          "group_index": 527,
+          "frame_index": 0,
+          "raw_file": "raw/527_a_roll8_f00.png",
+          "w": 8,
+          "h": 16,
+          "dat_x": 425,
+          "dat_y": 297,
+          "rel_x": 288,
+          "rel_y": 295
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 528,
+      "name": "a_roll110",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 53,
+        "y": 188,
+        "w": 6,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 528,
+          "frame_index": 0,
+          "raw_file": "raw/528_a_roll110_f00.png",
+          "w": 6,
+          "h": 10,
+          "dat_x": 190,
+          "dat_y": 190,
+          "rel_x": 53,
+          "rel_y": 188
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 529,
+      "name": "a_roll111",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 69,
+        "y": 192,
+        "w": 6,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 529,
+          "frame_index": 0,
+          "raw_file": "raw/529_a_roll111_f00.png",
+          "w": 6,
+          "h": 10,
+          "dat_x": 206,
+          "dat_y": 194,
+          "rel_x": 69,
+          "rel_y": 192
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 530,
+      "name": "a_roll112",
+      "type": "TRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 85,
+        "y": 197,
+        "w": 6,
+        "h": 9
+      },
+      "frames": [
+        {
+          "group_index": 530,
+          "frame_index": 0,
+          "raw_file": "raw/530_a_roll112_f00.png",
+          "w": 6,
+          "h": 9,
+          "dat_x": 222,
+          "dat_y": 199,
+          "rel_x": 85,
+          "rel_y": 197
+        }
+      ],
+      "unified_frames": []
+    },
+    {
+      "group_index": 537,
+      "name": "a_roll9",
+      "type": "TLightRollover",
+      "frame_count": 1,
+      "unified_bbox": {
+        "x": 103,
+        "y": 82,
+        "w": 13,
+        "h": 10
+      },
+      "frames": [
+        {
+          "group_index": 537,
+          "frame_index": 0,
+          "raw_file": "raw/537_a_roll9_f00.png",
+          "w": 13,
+          "h": 10,
+          "dat_x": 240,
+          "dat_y": 84,
+          "rel_x": 103,
+          "rel_y": 82
+        }
+      ],
+      "unified_frames": []
+    }
+  ]
+}
